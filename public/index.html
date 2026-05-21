@@ -1,0 +1,1920 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Google Search Console -->
+  <meta name="google-site-verification" content="fpMiyEKDJnjmSmvcC1C1B3qtnfIQA91RBAfkCJlL8Lk"/>
+
+  <!-- SEO -->
+  <title>Lonchería El Güero · Vista Hermosa, Michoacán</title>
+  <meta name="description" content="Lonchería El Güero en Vista Hermosa, Michoacán. Tortas, desayunos, platillos, bebidas y más. Servicio a domicilio. Llámanos al 328 524 3317."/>
+  <meta name="keywords" content="loncheria el guero, tortas vista hermosa, loncheria michoacan, desayunos vista hermosa, comida vista hermosa, loncheria alvareño"/>
+  <meta name="author" content="Lonchería El Güero"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://loncheriaelguero.com"/>
+
+  <!-- Open Graph (Facebook, WhatsApp, etc.) -->
+  <meta property="og:type" content="restaurant"/>
+  <meta property="og:title" content="Lonchería El Güero · Vista Hermosa, Michoacán"/>
+  <meta property="og:description" content="Tortas, desayunos y platillos preparados al momento. Desde 2004 sirviendo con sabor. Servicio a domicilio disponible."/>
+  <meta property="og:image" content="foto-dia.webp"/>
+  <meta property="og:url" content="https://loncheriaelguero.com"/>
+  <meta property="og:locale" content="es_MX"/>
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Lonchería El Güero"/>
+  <meta name="twitter:description" content="Tortas, desayunos y platillos. Vista Hermosa, Michoacán."/>
+  <meta name="twitter:image" content="foto-dia.webp"/>
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230D0D0D'/><text y='72' x='50' text-anchor='middle' font-size='58' font-family='Arial Black,sans-serif' font-weight='900' fill='%23E8A020'>EG</text></svg>"/>
+
+  <!-- Schema.org JSON-LD (Google rich results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Lonchería El Güero",
+    "description": "Tortas, desayunos y platillos preparados al momento. Desde 2004 sirviendo con sabor.",
+    "url": "https://loncheriaelguero.com",
+    "telephone": "+523285243317",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Carretera Tanhuato s/n",
+      "addressLocality": "Vista Hermosa",
+      "addressRegion": "Michoacán",
+      "addressCountry": "MX"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 20.26623207113336,
+      "longitude": -102.47097398480702
+    },
+    "openingHours": ["Mo-Sa 07:00-17:00"],
+    "servesCuisine": "Mexicana",
+    "priceRange": "$100-$200",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "4"
+    }
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0D0D0D;
+      --surface: #161616;
+      --border: #2a2a2a;
+      --text: #F0EDE8;
+      --muted: #7a7570;
+      --accent: #E8A020;
+      --accent-dim: rgba(232,160,32,0.12);
+      --white: #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ── IMÁGENES Y MEDIOS SIEMPRE FLUIDOS ── */
+    img, video, picture, figure {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+      object-fit: cover;
+    }
+
+    /* Imágenes dentro de contenedores con altura fija */
+    .img-cover {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* Imágenes hero (banner ancho completo) */
+    .img-hero {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      position: absolute;
+      top: 0; left: 0;
+    }
+
+    /* Contenedor de imagen con aspect ratio fijo */
+    .img-wrapper {
+      width: 100%;
+      overflow: hidden;
+    }
+    .img-wrapper img { width: 100%; height: auto; display: block; }
+
+    /* Aspect ratios útiles para banners/fotos */
+    .ratio-16-9  { aspect-ratio: 16/9; }
+    .ratio-4-3   { aspect-ratio: 4/3; }
+    .ratio-1-1   { aspect-ratio: 1/1; }
+    .ratio-3-2   { aspect-ratio: 3/2; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.25rem 3rem;
+      background: rgba(13,13,13,0.95);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px);
+    }
+
+    .nav-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex; gap: 2rem; list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+
+    .nav-cta {
+      display: flex; align-items: center; gap: 0.5rem;
+      text-decoration: none;
+      background: var(--accent);
+      color: var(--bg);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.6rem 1.25rem;
+      transition: opacity 0.2s;
+    }
+
+    .nav-cta:hover { opacity: 0.88; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 0 3rem 5rem;
+      padding-top: 80px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-bg-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(8rem, 20vw, 22rem);
+      color: rgba(255,255,255,0.018);
+      white-space: nowrap;
+      pointer-events: none;
+      letter-spacing: 0.05em;
+      user-select: none;
+    }
+
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.68rem; font-weight: 500;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-tag::before {
+      content: ''; display: inline-block;
+      width: 28px; height: 1px;
+      background: var(--accent);
+    }
+
+    /* ── INDICADOR ABIERTO/CERRADO ── */
+    .status-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.65rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: #22c55e;
+      border-left: 2px solid #22c55e;
+      padding-left: 0.6rem;
+      margin-bottom: 1rem;
+    }
+
+    .status-badge.cerrado {
+      color: #7a7570;
+      border-left-color: #7a7570;
+    }
+
+    .status-dot {
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: #22c55e;
+      animation: blink 2s ease-in-out infinite;
+      flex-shrink: 0;
+    }
+
+    .cerrado .status-dot {
+      background: #7a7570;
+      animation: none;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.2; }
+    }
+
+    .hero-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(4rem, 10vw, 10rem);
+      line-height: 0.9;
+      letter-spacing: 0.03em;
+      color: var(--text);
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-title span { color: var(--accent); }
+
+    .hero-bottom {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-desc {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: var(--muted);
+      max-width: 38ch;
+    }
+
+    .hero-actions {
+      display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;
+    }
+
+    .btn-call {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      text-decoration: none;
+      background: var(--accent);
+      color: var(--bg);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.9rem 1.8rem;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    .btn-call:hover { opacity: 0.9; transform: translateY(-2px); }
+
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.9rem 1.8rem;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-ghost:hover { border-color: var(--text); color: var(--text); }
+
+    .hero-stat {
+      text-align: right;
+    }
+
+    .hero-stat-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 3.5rem;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ── SECTION SHARED ── */
+    .section { padding: 6rem 3rem; border-bottom: 1px solid var(--border); }
+
+    .section-header {
+      display: flex; align-items: baseline; gap: 1rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .section-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1rem;
+      color: var(--accent);
+      letter-spacing: 0.1em;
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 5vw, 4rem);
+      letter-spacing: 0.04em;
+      color: var(--text);
+    }
+
+    .section-line {
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+      margin-left: 1rem;
+    }
+
+    /* ── MENU ── */
+    #menu { background: var(--bg); }
+
+    .menu-intro {
+      max-width: 44ch;
+      font-size: 0.88rem;
+      line-height: 1.8;
+      color: var(--muted);
+      margin-bottom: 3rem;
+      margin-top: -1.5rem;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .menu-item {
+      background: var(--bg);
+      padding: 2rem 1.75rem;
+      position: relative;
+      overflow: hidden;
+      transition: background 0.3s;
+      cursor: default;
+    }
+
+    .menu-item::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 3px;
+      background: var(--accent);
+      transform: scaleY(0);
+      transform-origin: bottom;
+      transition: transform 0.3s;
+    }
+
+    .menu-item:hover { background: var(--surface); }
+    .menu-item:hover::before { transform: scaleY(1); }
+
+    .menu-item-emoji {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    .menu-item-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.5rem;
+      letter-spacing: 0.05em;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+
+    .menu-item-desc {
+      font-size: 0.78rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    .menu-item-badge {
+      position: absolute;
+      top: 1.25rem; right: 1.25rem;
+      background: var(--accent-dim);
+      color: var(--accent);
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.6rem;
+    }
+
+    /* ── MENU TABS ── */
+    .menu-tabs {
+      display: flex; gap: 0; margin-bottom: 2.5rem;
+      border: 1px solid var(--border);
+      overflow-x: auto; scrollbar-width: none;
+    }
+    .menu-tabs::-webkit-scrollbar { display: none; }
+    .menu-tab {
+      padding: 0.75rem 1.5rem;
+      font-size: 0.7rem; font-weight: 600;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted); cursor: pointer;
+      border: none; background: transparent;
+      border-right: 1px solid var(--border);
+      transition: background 0.2s, color 0.2s;
+      white-space: nowrap; font-family: 'Outfit', sans-serif;
+    }
+    .menu-tab:last-child { border-right: none; }
+    .menu-tab.active { background: var(--accent); color: var(--bg); }
+    .menu-tab:hover:not(.active) { background: var(--surface); color: var(--text); }
+    .menu-panel { display: none; }
+    .menu-panel.active { display: block; }
+    .menu-category { margin-bottom: 2.5rem; }
+    .menu-category-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.1rem; letter-spacing: 0.1em;
+      color: var(--accent); margin-bottom: 1rem;
+      padding-bottom: 0.5rem; border-bottom: 1px solid var(--border);
+    }
+    .menu-list-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 0.4rem 2rem;
+    }
+    .menu-list-item {
+      display: flex; align-items: center; gap: 0.6rem;
+      font-size: 0.85rem; color: var(--text);
+      padding: 0.35rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    .menu-list-item::before {
+      content: ''; width: 5px; height: 5px;
+      border-radius: 50%; background: var(--accent); flex-shrink: 0;
+    }
+    .menu-subcategory {
+      font-size: 0.7rem; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--muted); margin: 1.25rem 0 0.6rem;
+    }
+
+    /* ── CARRUSEL ── */
+    .carrusel {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      background: #000;
+      margin-top: 3px;
+    }
+
+    .carrusel-track {
+      display: flex;
+      transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      will-change: transform;
+    }
+
+    .carrusel-slide {
+      min-width: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .carrusel-slide img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      object-position: center 40%;
+      display: block;
+      filter: brightness(0.9) contrast(1.05) saturate(1.1);
+      transition: transform 6s ease;
+      image-rendering: -webkit-optimize-contrast;
+    }
+
+    .carrusel-slide.active img {
+      transform: scale(1.04);
+    }
+
+    .carrusel-overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 3rem 2.5rem 2rem;
+      background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 100%);
+    }
+
+    .carrusel-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .carrusel-caption {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      color: #fff;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .carrusel-btn {
+      position: absolute;
+      top: 50%; transform: translateY(-50%);
+      width: 44px; height: 44px;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      z-index: 10;
+      display: flex; align-items: center; justify-content: center;
+      transition: transform 0.2s;
+      padding: 0;
+    }
+
+    .carrusel-btn:hover { transform: translateY(-50%) scale(1.15); }
+
+    .carrusel-prev { left: 1rem; }
+    .carrusel-next { right: 1rem; }
+
+    .carrusel-dots {
+      position: absolute;
+      bottom: 1.25rem;
+      right: 1.5rem;
+      display: flex;
+      gap: 0.5rem;
+      z-index: 10;
+    }
+
+    .carrusel-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.4);
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+      border: none;
+    }
+
+    .carrusel-dot.active {
+      background: var(--accent);
+      transform: scale(1.3);
+    }
+
+    @media (max-width: 768px) {
+      .carrusel-slide img { height: 320px; }
+      .carrusel-caption { font-size: 1.6rem; }
+      .carrusel-btn { width: 38px; height: 38px; font-size: 1rem; }
+    }
+    #referencia { background: var(--surface); }
+
+    .ref-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px;
+      margin-bottom: 3px;
+    }
+
+    .ref-video-row {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .ref-item {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg);
+    }
+
+    .ref-item img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      object-position: center 30%;
+      display: block;
+      filter: brightness(0.95) contrast(1.05) saturate(1.1);
+      transition: transform 0.5s ease, filter 0.4s ease;
+      image-rendering: -webkit-optimize-contrast;
+    }
+
+    .ref-item:hover img {
+      transform: scale(1.04);
+      filter: brightness(1.05) contrast(1.1) saturate(1.2);
+    }
+
+    .ref-item-overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 1rem 1.25rem;
+      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+    }
+
+    .ref-item-label {
+      font-size: 0.6rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .ref-item-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.3rem;
+      color: #fff;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+    }
+
+    .ref-video {
+      width: 100%;
+      position: relative;
+      background: #000;
+      overflow: hidden;
+      margin-top: 3px;
+    }
+
+    .ref-video video {
+      width: 100%;
+      height: 560px;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      filter: brightness(0.92) contrast(1.08) saturate(1.15);
+      transition: filter 0.4s ease;
+    }
+
+    .ref-video:hover video {
+      filter: brightness(1) contrast(1.1) saturate(1.2);
+    }
+
+    /* Gradiente superior e inferior sobre el video */
+    .ref-video::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 120px;
+      background: linear-gradient(to bottom, rgba(13,13,13,0.6), transparent);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .ref-video::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 120px;
+      background: linear-gradient(to top, rgba(13,13,13,0.7), transparent);
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .ref-video-label {
+      position: absolute;
+      top: 1.5rem; left: 1.5rem;
+      background: var(--accent);
+      color: var(--bg);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.85rem;
+      z-index: 2;
+    }
+
+    /* Título grande sobre el video */
+    .ref-video-title {
+      position: absolute;
+      bottom: 2rem; left: 2rem;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .ref-video-title p {
+      font-size: 0.62rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+
+    .ref-video-title h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: #fff;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    @media (max-width: 768px) {
+      .ref-video video { height: 320px; }
+      .ref-video-title h3 { font-size: 2rem; }
+    }
+
+    .ref-video-label {
+      position: absolute;
+      top: 1.25rem; left: 1.25rem;
+      background: var(--accent);
+      color: var(--bg);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.75rem;
+    }
+
+    @media (max-width: 768px) {
+      .ref-grid { grid-template-columns: 1fr; }
+      .ref-item img { height: 220px; }
+      .ref-video video { max-height: 300px; }
+      .ref-video-grid { grid-template-columns: 1fr !important; }
+      #referencia div[style*="grid-template-columns:1fr 1fr 1fr"] {
+        grid-template-columns: 1fr !important;
+      }
+    }
+    #galeria { background: var(--bg); overflow: hidden; padding: 0; }
+
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 300px 300px;
+      gap: 3px;
+    }
+
+    .galeria-item {
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Foto grande ocupa 2 filas y 2 columnas */
+    .galeria-item.large {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    .galeria-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.5s ease, filter 0.4s ease;
+      filter: brightness(0.9) contrast(1.05) saturate(1.1);
+      image-rendering: -webkit-optimize-contrast;
+    }
+
+    .galeria-item:hover img {
+      transform: scale(1.05);
+      filter: brightness(1);
+    }
+
+    .galeria-overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      padding: 1.5rem;
+      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .galeria-item:hover .galeria-overlay { opacity: 1; }
+
+    /* Overlay siempre visible en la foto grande */
+    .galeria-item.large .galeria-overlay { opacity: 1; }
+
+    .galeria-label {
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .galeria-caption {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.6rem;
+      color: #fff;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    @media (max-width: 768px) {
+      .galeria-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 200px 200px;
+      }
+      .galeria-item.large {
+        grid-column: span 2;
+        grid-row: span 1;
+      }
+      .galeria-overlay { opacity: 1; }
+    }
+
+    @media (max-width: 480px) {
+      .galeria-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+      }
+      .galeria-item, .galeria-item.large {
+        grid-column: span 1;
+        grid-row: span 1;
+        min-height: 220px;
+      }
+    }
+
+    .rating-hero {
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+      margin-bottom: 3rem;
+      padding: 2.5rem;
+      border: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+
+    .rating-big {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 6rem;
+      color: var(--accent);
+      line-height: 1;
+    }
+
+    .rating-stars {
+      display: flex; gap: 4px; margin-bottom: 0.5rem;
+    }
+
+    .star { color: var(--accent); font-size: 1.3rem; }
+    .star.half { opacity: 0.5; }
+
+    .rating-count {
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+    }
+
+    .rating-source {
+      margin-left: auto;
+      text-align: right;
+    }
+
+    .rating-source-name {
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .rating-source-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      color: var(--text);
+      letter-spacing: 0.08em;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1px;
+      background: var(--border);
+    }
+
+    .review-card {
+      background: var(--surface);
+      padding: 1.75rem;
+      transition: background 0.2s;
+    }
+
+    .review-card:hover { background: #1d1d1d; }
+
+    .review-stars { display: flex; gap: 3px; margin-bottom: 1rem; }
+    .review-star { color: var(--accent); font-size: 0.85rem; }
+
+    .review-text {
+      font-size: 0.83rem;
+      line-height: 1.75;
+      color: var(--text);
+      margin-bottom: 1.25rem;
+      font-style: italic;
+    }
+
+    .review-author {
+      display: flex; align-items: center; gap: 0.75rem;
+    }
+
+    .review-avatar {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--accent-dim);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.75rem; font-weight: 600; color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .review-name {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .review-date {
+      font-size: 0.68rem;
+      color: var(--muted);
+    }
+
+    /* ── CÓMO LLEGAR ── */
+    #llegar { background: var(--bg); }
+
+    .llegar-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .llegar-info { display: flex; flex-direction: column; gap: 2rem; }
+
+    .info-block { border-left: 2px solid var(--accent); padding-left: 1.25rem; }
+
+    .info-block-label {
+      font-size: 0.62rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+
+    .info-block-value {
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .info-block-sub {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    .map-embed {
+      width: 100%;
+      aspect-ratio: 16/10;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .map-embed iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      filter: grayscale(80%) invert(90%) contrast(90%);
+      display: block;
+    }
+
+    .map-overlay-btn {
+      position: absolute;
+      bottom: 1rem; right: 1rem;
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--accent);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.6rem 1rem;
+      transition: opacity 0.2s;
+      z-index: 2;
+    }
+
+    .map-overlay-btn:hover { opacity: 0.88; }
+
+    /* ── TELEFONO FLOTANTE ── */
+    .tel-bar {
+      position: fixed;
+      bottom: 1.5rem; right: 1.5rem;
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .tel-btn {
+      display: flex; align-items: center; gap: 0.75rem;
+      text-decoration: none;
+      background: var(--accent);
+      color: var(--bg);
+      padding: 0.85rem 1.5rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      box-shadow: 0 8px 32px rgba(232,160,32,0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: pulse 2.5s ease-in-out infinite;
+      white-space: nowrap;
+    }
+
+    .tel-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(232,160,32,0.5);
+    }
+
+    /* Texto del botón — visible en desktop, oculto en móvil */
+    .tel-btn-label { display: inline; }
+
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 8px 32px rgba(232,160,32,0.35); }
+      50% { box-shadow: 0 8px 40px rgba(232,160,32,0.6); }
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--surface);
+      padding: 2rem 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.3rem;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+    }
+
+    .footer-copy {
+      font-size: 0.7rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+    }
+
+    /* ── REDES SOCIALES ── */
+    .social-links {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+
+    .social-link:hover { border-color: var(--accent); color: var(--accent); }
+
+    .social-link svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ── HAMBURGER MENU ── */
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+    .nav-hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--text);
+      transition: all 0.3s;
+    }
+    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .nav-mobile-menu {
+      display: none;
+      position: fixed;
+      top: 60px; left: 0; right: 0;
+      background: rgba(13,13,13,0.98);
+      border-bottom: 1px solid var(--border);
+      padding: 1.5rem;
+      z-index: 99;
+      flex-direction: column;
+      gap: 0;
+    }
+    .nav-mobile-menu.open { display: flex; }
+    .nav-mobile-menu a {
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+      transition: color 0.2s;
+    }
+    .nav-mobile-menu a:last-child { border-bottom: none; }
+    .nav-mobile-menu a:hover { color: var(--accent); }
+
+    /* ── TABLET (768px - 1024px) ── */
+    @media (max-width: 1024px) {
+      nav { padding: 1rem 2rem; }
+      .nav-links { gap: 1.25rem; }
+      .nav-links a { font-size: 0.68rem; }
+      .hero { padding: 0 2rem 4rem; padding-top: 80px; }
+      .section { padding: 5rem 2rem; }
+      .llegar-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .rating-hero { gap: 1.5rem; padding: 1.75rem; }
+      footer { padding: 2rem; }
+    }
+
+    /* ── MOBILE (max 768px) ── */
+    @media (max-width: 768px) {
+      /* NAV */
+      nav { padding: 1rem 1.25rem; }
+      .nav-links { display: none; }
+      .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+
+      /* HERO */
+      .hero {
+        padding: 0 1.25rem 3rem;
+        padding-top: 70px;
+        min-height: 100svh;
+      }
+      .hero-title { font-size: clamp(3rem, 14vw, 5rem); margin-bottom: 1.5rem; }
+      .hero-tag { font-size: 0.6rem; }
+      .hero-bottom { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+      .hero-desc { max-width: 100%; font-size: 0.85rem; }
+      .hero-actions { width: 100%; }
+      .btn-call, .btn-ghost { width: 100%; justify-content: center; padding: 1rem; }
+      .hero-stat { align-self: flex-end; }
+      .hero-stat-num { font-size: 2.5rem; }
+
+      /* SECTIONS */
+      .section { padding: 3.5rem 1.25rem; }
+      .section-header { margin-bottom: 2rem; }
+      .section-title { font-size: clamp(1.8rem, 8vw, 2.5rem); }
+
+      /* MENU */
+      .menu-intro { max-width: 100%; margin-bottom: 1.5rem; }
+      .menu-tabs { overflow-x: auto; }
+      .menu-tab { padding: 0.65rem 1rem; font-size: 0.65rem; }
+      .menu-list-grid { grid-template-columns: 1fr 1fr; gap: 0.3rem 1rem; }
+      .menu-list-item { font-size: 0.8rem; }
+
+      /* RESEÑAS */
+      .rating-hero {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        padding: 1.25rem;
+      }
+      .rating-source { margin-left: 0; text-align: left; }
+      .rating-big { font-size: 4rem; }
+      .reviews-grid { grid-template-columns: 1fr; }
+
+      /* CÓMO LLEGAR */
+      .llegar-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .map-embed { aspect-ratio: 4/3; }
+      .info-block-value { font-size: 0.9rem; }
+
+      /* BOTÓN FLOTANTE — solo ícono en móvil */
+      .tel-bar { bottom: 1rem; right: 1rem; left: auto; flex-direction: column; gap: 0.5rem; }
+      .tel-btn { width: 48px; height: 48px; padding: 0; border-radius: 50%; justify-content: center; animation: none; }
+      .tel-btn-label { display: none; }
+
+      /* SERVICIOS */
+      #servicios .section-header { margin-bottom: 2rem; }
+      #servicios > div[style*="grid"] { grid-template-columns: 1fr !important; }
+
+      /* FOOTER */
+      footer {
+        padding: 1.5rem 1.25rem;
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+        padding-bottom: 8rem; /* espacio para botones flotantes */
+      }
+    }
+
+    /* ── MOBILE PEQUEÑO (max 380px) ── */
+    @media (max-width: 380px) {
+      .hero-title { font-size: clamp(2.5rem, 13vw, 3.5rem); }
+      .menu-list-grid { grid-template-columns: 1fr; }
+      .menu-tab { padding: 0.6rem 0.75rem; font-size: 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING CALL BUTTON -->
+  <div class="tel-bar">
+    <a href="tel:+523285243317" class="tel-btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+      </svg>
+      <span class="tel-btn-label">328 524 3317</span>
+    </a>
+    <a href="tel:+523511229510" class="tel-btn" style="background:var(--surface);border:1px solid var(--accent);color:var(--accent);box-shadow:none;animation:none;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/>
+      </svg>
+      <span class="tel-btn-label">351 122 9510</span>
+    </a>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">El Güero</div>
+    <ul class="nav-links">
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#referencia">Platillos</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#valoraciones">Reseñas</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#llegar">Cómo llegar</a></li>
+    </ul>
+    <a href="tel:+523285243317" class="nav-cta">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      328 524 3317
+    </a>
+    <button class="nav-hamburger" onclick="toggleMenu()" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="nav-mobile-menu" id="mobileMenu">
+    <a href="#menu" onclick="closeMenu()">Menú</a>
+    <a href="#referencia" onclick="closeMenu()">Platillos</a>
+    <a href="#galeria" onclick="closeMenu()">Galería</a>
+    <a href="#valoraciones" onclick="closeMenu()">Reseñas</a>
+    <a href="#servicios" onclick="closeMenu()">Servicios</a>
+    <a href="#llegar" onclick="closeMenu()">Cómo llegar</a>
+    <a href="tel:+523285243317" style="color:var(--accent);margin-top:0.5rem;">📞 328 524 3317</a>
+    <a href="tel:+523511229510" style="color:var(--muted);">📱 351 122 9510</a>
+    <div style="display:flex;gap:0.75rem;padding:1rem 0;border-top:1px solid var(--border);margin-top:0.5rem;">
+      <a href="https://www.tiktok.com/@_loncheriaelguero" target="_blank" class="social-link" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.16 8.16 0 0 0 4.77 1.52V6.75a4.85 4.85 0 0 1-1-.06z"/></svg>
+      </a>
+      <a href="https://www.facebook.com/RESTAURANTDECOMIDA" target="_blank" class="social-link" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/loncheriaelguero" target="_blank" class="social-link" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <!-- 
+    PARA AGREGAR UNA IMAGEN DE FONDO AL HERO:
+    Pon tu imagen en la carpeta public/ y agrega esto dentro de .hero:
+    <img src="tu-imagen.jpg" class="img-hero" alt="Lonchería El Güero">
+    Asegúrate que .hero tenga: position: relative; overflow: hidden;
+  -->
+  <section class="hero">
+    <div class="hero-bg-text">GÜERO</div>
+    <div class="hero-tag">Lonchería · Vista Hermosa, Michoacán</div>
+    <div id="statusBadge" class="status-badge"></div>
+    <h1 class="hero-title">
+      Lonchería<br><span>El Güero</span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="hero-desc">Tortas, sabor de siempre. Preparadas al momento con ingredientes frescos. La lonchería de confianza en Vista Hermosa.</p>
+      <div class="hero-actions">
+        <a href="tel:+523285243317" class="btn-call">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Hacer un pedido
+        </a>
+        <a href="#menu" class="btn-ghost">Ver menú ↓</a>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">4.7</div>
+        <div class="hero-stat-label">★ en Google</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Menú</h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="menu-intro">Desde 2004 sirviendo con sabor. Todo preparado al momento con ingredientes frescos.</p>
+
+    <div class="menu-tabs">
+      <button class="menu-tab active" onclick="showTab('tortas')">Tortas</button>
+      <button class="menu-tab" onclick="showTab('desayunos')">Desayunos</button>
+      <button class="menu-tab" onclick="showTab('platillos')">Platillos</button>
+      <button class="menu-tab" onclick="showTab('otros')">Otros</button>
+      <button class="menu-tab" onclick="showTab('bebidas')">Bebidas</button>
+    </div>
+
+    <!-- TORTAS -->
+    <div id="tab-tortas" class="menu-panel active">
+      <div class="menu-list-grid">
+        <div class="menu-list-item">Especial</div>
+        <div class="menu-list-item">Cubana</div>
+        <div class="menu-list-item">Hawaiana</div>
+        <div class="menu-list-item">Mexicana</div>
+        <div class="menu-list-item">Milanesa de res</div>
+        <div class="menu-list-item">Milanesa de pollo</div>
+        <div class="menu-list-item">Asada</div>
+        <div class="menu-list-item">Pierna</div>
+        <div class="menu-list-item">Adobada</div>
+        <div class="menu-list-item">Chorizo</div>
+        <div class="menu-list-item">Tinga</div>
+        <div class="menu-list-item">Molida</div>
+        <div class="menu-list-item">Salchicha</div>
+        <div class="menu-list-item">Jamón</div>
+        <div class="menu-list-item">Panela</div>
+      </div>
+    </div>
+
+    <!-- DESAYUNOS -->
+    <div id="tab-desayunos" class="menu-panel">
+      <div class="menu-category">
+        <p class="menu-subcategory">Huevos con</p>
+        <div class="menu-list-grid">
+          <div class="menu-list-item">Jamón</div>
+          <div class="menu-list-item">Salchicha</div>
+          <div class="menu-list-item">Tocino</div>
+          <div class="menu-list-item">Chorizo</div>
+          <div class="menu-list-item">A la mexicana</div>
+          <div class="menu-list-item">Rancheros</div>
+          <div class="menu-list-item">Revueltos</div>
+          <div class="menu-list-item">Omelette</div>
+        </div>
+      </div>
+      <div class="menu-category">
+        <p class="menu-subcategory">Chilaquiles</p>
+        <div class="menu-list-grid">
+          <div class="menu-list-item">Rojos</div>
+          <div class="menu-list-item">Verdes</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PLATILLOS -->
+    <div id="tab-platillos" class="menu-panel">
+      <div class="menu-list-grid">
+        <div class="menu-list-item">Milanesa de res</div>
+        <div class="menu-list-item">Milanesa de pollo</div>
+        <div class="menu-list-item">Carne asada</div>
+        <div class="menu-list-item">Pollo a la plancha</div>
+        <div class="menu-list-item">Bistec a la mexicana</div>
+        <div class="menu-list-item">Fajitas de pollo</div>
+        <div class="menu-list-item">Filete de pescado empanizado</div>
+        <div class="menu-list-item">Filete de pescado a la plancha</div>
+      </div>
+    </div>
+
+    <!-- OTROS -->
+    <div id="tab-otros" class="menu-panel">
+      <div class="menu-list-grid">
+        <div class="menu-list-item">Quesadillas</div>
+        <div class="menu-list-item">Burritos</div>
+        <div class="menu-list-item">Sincronizadas</div>
+        <div class="menu-list-item">Hamburguesas con papas</div>
+        <div class="menu-list-item">Chavindecas</div>
+        <div class="menu-list-item">Gringas</div>
+        <div class="menu-list-item">Ensaladas</div>
+        <div class="menu-list-item">Sándwich</div>
+      </div>
+    </div>
+
+    <!-- BEBIDAS -->
+    <div id="tab-bebidas" class="menu-panel">
+      <div class="menu-category">
+        <p class="menu-subcategory">Aguas frescas</p>
+        <div class="menu-list-grid">
+          <div class="menu-list-item">Piña</div>
+          <div class="menu-list-item">Papaya</div>
+          <div class="menu-list-item">Limón</div>
+          <div class="menu-list-item">Avena</div>
+          <div class="menu-list-item">Fresa</div>
+          <div class="menu-list-item">Jamaica</div>
+          <div class="menu-list-item">Naranja</div>
+        </div>
+      </div>
+      <div class="menu-category">
+        <p class="menu-subcategory">Refrescos</p>
+        <div class="menu-list-grid">
+          <div class="menu-list-item">Coca-Cola</div>
+          <div class="menu-list-item">Sprite</div>
+          <div class="menu-list-item">Fanta</div>
+          <div class="menu-list-item">Manzanita</div>
+          <div class="menu-list-item">Fresca</div>
+          <div class="menu-list-item">Agua mineral</div>
+          <div class="menu-list-item">Delaware</div>
+        </div>
+      </div>
+      <div class="menu-category">
+        <p class="menu-subcategory">Otros</p>
+        <div class="menu-list-grid">
+          <div class="menu-list-item">Licuado de plátano</div>
+          <div class="menu-list-item">Licuado de manzana</div>
+          <div class="menu-list-item">Licuado de papaya</div>
+          <div class="menu-list-item">Licuado de fresa</div>
+          <div class="menu-list-item">Jugo de naranja natural</div>
+          <div class="menu-list-item">Jugo de zanahoria</div>
+          <div class="menu-list-item">Jugo del Valle</div>
+          <div class="menu-list-item">Agua natural</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:2.5rem;padding:1.5rem;border:1px dashed rgba(232,160,32,0.3);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:var(--accent-dim);">
+      <p style="font-size:0.82rem;color:var(--muted);">¿Quieres ordenar o tienes alguna duda del menú?</p>
+      <a href="tel:+523285243317" style="display:inline-flex;align-items:center;gap:0.5rem;text-decoration:none;background:var(--accent);color:var(--bg);font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.7rem 1.4rem;">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        Llamar ahora
+      </a>
+    </div>
+  </section>
+
+  <!-- REFERENCIA DE PLATILLOS -->
+  <section id="referencia" class="section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Referencia de platillos</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <!-- Carrusel de fotos -->
+    <div class="carrusel" id="carrusel">
+      <div class="carrusel-track" id="carruselTrack">
+        <div class="carrusel-slide">
+          <img src="platillo-torta.webp" alt="Torta El Güero"/>
+          <div class="carrusel-overlay">
+            <p class="carrusel-label">Nuestras tortas</p>
+            <p class="carrusel-caption">Preparadas al momento</p>
+          </div>
+        </div>
+        <div class="carrusel-slide">
+          <img src="platillo-molletes.webp" alt="Molletes El Güero"/>
+          <div class="carrusel-overlay">
+            <p class="carrusel-label">Desayunos</p>
+            <p class="carrusel-caption">Molletes con café</p>
+          </div>
+        </div>
+        <div class="carrusel-slide">
+          <img src="platillo-platos.webp" alt="Platillos El Güero"/>
+          <div class="carrusel-overlay">
+            <p class="carrusel-label">Platillos</p>
+            <p class="carrusel-caption">Milanesas y carnes</p>
+          </div>
+        </div>
+        <div class="carrusel-slide">
+          <img src="foto-interior.webp" alt="Interior El Güero"/>
+          <div class="carrusel-overlay">
+            <p class="carrusel-label">Nuestro local</p>
+            <p class="carrusel-caption">Amplio y cómodo</p>
+          </div>
+        </div>
+        <div class="carrusel-slide">
+          <img src="foto-dia.webp" alt="Fachada El Güero"/>
+          <div class="carrusel-overlay">
+            <p class="carrusel-label">Visítanos</p>
+            <p class="carrusel-caption">Lonchería El Güero</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controles -->
+      <button class="carrusel-btn carrusel-prev" onclick="moverCarrusel(-1)" aria-label="Anterior">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
+          <circle cx="22" cy="22" r="21.5" stroke="#E8A020" stroke-opacity="0.5"/>
+          <circle cx="22" cy="22" r="21.5" fill="#E8A020" fill-opacity="0.08"/>
+          <polyline points="25,14 17,22 25,30" stroke="#E8A020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <button class="carrusel-btn carrusel-next" onclick="moverCarrusel(1)" aria-label="Siguiente">
+        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
+          <circle cx="22" cy="22" r="21.5" stroke="#E8A020" stroke-opacity="0.5"/>
+          <circle cx="22" cy="22" r="21.5" fill="#E8A020" fill-opacity="0.08"/>
+          <polyline points="19,14 27,22 19,30" stroke="#E8A020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <!-- Puntos indicadores -->
+      <div class="carrusel-dots" id="carruselDots"></div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria">
+    <div class="galeria-grid">
+
+      <!-- Foto grande: fachada de día (ocupa 2 cols x 2 filas) -->
+      <div class="galeria-item large">
+        <img src="foto-dia.webp" alt="Fachada Lonchería El Güero"/>
+        <div class="galeria-overlay">
+          <p class="galeria-label">Nuestro local</p>
+          <p class="galeria-caption">Lonchería El Güero</p>
+        </div>
+      </div>
+
+      <!-- Interior -->
+      <div class="galeria-item">
+        <img src="foto-interior.webp" alt="Interior Lonchería El Güero"/>
+        <div class="galeria-overlay">
+          <p class="galeria-label">Ambiente</p>
+          <p class="galeria-caption">Amplio y cómodo</p>
+        </div>
+      </div>
+
+      <!-- Noche -->
+      <div class="galeria-item">
+        <img src="foto-noche.webp" alt="Lonchería El Güero de noche"/>
+        <div class="galeria-overlay">
+          <p class="galeria-label">Horario de Apertura</p>
+          <p class="galeria-caption">Desde las 7 am</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VALORACIONES -->
+  <section id="valoraciones" class="section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Reseñas</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="rating-hero">
+      <div>
+        <div class="rating-big">4.7</div>
+      </div>
+      <div>
+        <div class="rating-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          <span class="star">★</span><span class="star half">★</span>
+        </div>
+        <div class="rating-count">Basado en reseñas de Google Maps</div>
+      </div>
+      <div class="rating-source" style="margin-left:auto;">
+        <div class="rating-source-name">Valoración en</div>
+        <div class="rating-source-logo">Google Maps</div>
+      </div>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">
+          <span class="review-star">★</span><span class="review-star">★</span>
+          <span class="review-star">★</span><span class="review-star">★</span><span class="review-star">★</span>
+        </div>
+        <p class="review-text">"Excelente lugar para desayunar, almorzar y también comer. El güero te atiende muy bien y la comida es sabrosa, también facturan y le dan un plus."</p>
+        <div class="review-author">
+          <div class="review-avatar">KC</div>
+          <div>
+            <div class="review-name">Kevin Eduardo Castañeda Espino</div>
+            <div class="review-date">Google · Guía local · 155 reseñas</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">
+          <span class="review-star">★</span><span class="review-star">★</span>
+          <span class="review-star">★</span><span class="review-star">★</span><span class="review-star">★</span>
+        </div>
+        <p class="review-text">"Muy buena comida, sobre todo los lonches cubanos."</p>
+        <div class="review-author">
+          <div class="review-avatar">GF</div>
+          <div>
+            <div class="review-name">Gilberto Flores</div>
+            <div class="review-date">Google · hace un día</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">
+          <span class="review-star">★</span><span class="review-star">★</span>
+          <span class="review-star">★</span><span class="review-star">★</span><span class="review-star">★</span>
+        </div>
+        <p class="review-text">"Excelente lugar, muy buen servicio y muy buena la comida."</p>
+        <div class="review-author">
+          <div class="review-avatar">LS</div>
+          <div>
+            <div class="review-name">Luis Salgado</div>
+            <div class="review-date">Google · hace 3 meses</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">
+          <span class="review-star">★</span><span class="review-star">★</span>
+          <span class="review-star">★</span><span class="review-star">★</span><span class="review-star">★</span>
+        </div>
+        <p class="review-text">"Ambiente de fonda a pie de carretera, de paso. Servicio regularmente rápido."</p>
+        <div class="review-author">
+          <div class="review-avatar">LM</div>
+          <div>
+            <div class="review-name">Luis Mariano Mata Ordaz</div>
+            <div class="review-date">Google · Guía local · hace 3 meses</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p style="margin-top:1.5rem;font-size:0.72rem;color:var(--muted);text-align:center;letter-spacing:0.06em;">
+      Reseñas reales de Google Maps · <a href="https://www.google.com/maps?q=20.26623207113336,-102.47097398480702" target="_blank" style="color:var(--accent);text-decoration:none;">Ver todas las reseñas →</a>
+    </p>
+  </section>
+
+  <!-- CÓMO LLEGAR -->
+  <section id="llegar" class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Cómo llegar</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="llegar-grid">
+      <div class="llegar-info">
+        <div class="info-block">
+          <div class="info-block-label">Dirección</div>
+          <div class="info-block-value">Carretera Tanhuato s/n · Vista Hermosa, Michoacan de Ocampo.</div>
+          <div class="info-block-sub">Vista Hermosa, Michoacán</div>
+        </div>
+        <div class="info-block">
+          <div class="info-block-label">Teléfono</div>
+          <div class="info-block-value">
+            <a href="tel:+523285243317" style="color:var(--accent);text-decoration:none;font-weight:600;">328 524 3317</a>
+          </div>
+          <div class="info-block-sub">Llama para hacer tu pedido</div>
+        </div>
+        <div class="info-block">
+          <div class="info-block-label">Celular</div>
+          <div class="info-block-value">
+            <a href="tel:+523511229510" style="color:var(--accent);text-decoration:none;font-weight:600;">351 122 9510</a>
+          </div>
+          <div class="info-block-sub">También disponible en este número</div>
+        </div>
+        <div class="info-block">
+          <div class="info-block-label">Horario</div>
+          <div class="info-block-value">Lun – Vie · 7:00 am – 5:00 pm</div>
+          <div class="info-block-sub">Sáb · 7:00 am – 4:00 pm</div>
+        </div>
+        <a href="https://www.google.com/maps?q=20.26623207113336,-102.47097398480702" target="_blank" class="btn-call" style="align-self:flex-start;margin-top:0.5rem;">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Abrir en Google Maps
+        </a>
+      </div>
+
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30014.0!2d-102.47097398480702!3d20.26623207113336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sLoncheria+El+Guero%2C+Vista+Hermosa%2C+Michoac%C3%A1n!5e0!3m2!1ses!2smx!4v1699000000000!5m2!1ses!2smx"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación Lonchería El Güero">
+        </iframe>
+        <a href="https://www.google.com/maps?q=20.26623207113336,-102.47097398480702" target="_blank" class="map-overlay-btn">
+          Ver mapa completo →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="section" style="background:var(--surface);">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Servicios</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);">
+
+      <!-- MÉTODOS DE PAGO -->
+      <div style="background:var(--surface);padding:2.5rem 2rem;">
+        <p style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:1.25rem;">Métodos de pago</p>
+        <div style="display:flex;flex-direction:column;gap:1rem;">
+
+          <div style="display:flex;align-items:center;gap:1rem;padding:1rem;border:1px solid var(--border);background:var(--bg);">
+            <div style="width:40px;height:40px;background:var(--accent-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
+            </div>
+            <div>
+              <p style="font-size:0.88rem;font-weight:600;color:var(--text);">Efectivo</p>
+              <p style="font-size:0.75rem;color:var(--muted);">Pago directo en el establecimiento</p>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:1rem;padding:1rem;border:1px solid var(--border);background:var(--bg);">
+            <div style="width:40px;height:40px;background:var(--accent-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M20 4H4c-1.11 0-2 .89-2 2v12c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg>
+            </div>
+            <div>
+              <p style="font-size:0.88rem;font-weight:600;color:var(--text);">Tarjeta</p>
+              <p style="font-size:0.75rem;color:var(--muted);">Crédito y débito aceptados</p>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:1rem;padding:1rem;border:1px solid var(--border);background:var(--bg);">
+            <div style="width:40px;height:40px;background:var(--accent-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
+            </div>
+            <div>
+              <p style="font-size:0.88rem;font-weight:600;color:var(--text);">Transferencia</p>
+              <p style="font-size:0.75rem;color:var(--muted);">SPEI / transferencia bancaria</p>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:1rem;padding:1rem;border:1px dashed rgba(232,160,32,0.3);background:var(--accent-dim);">
+            <div style="width:40px;height:40px;background:rgba(232,160,32,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zm-2 8l-3-3 1.41-1.41L10 14.17l4.59-4.58L16 11l-6 6z"/></svg>
+            </div>
+            <div>
+              <p style="font-size:0.88rem;font-weight:600;color:var(--accent);">Facturación disponible</p>
+              <p style="font-size:0.75rem;color:var(--muted);">Solicítala al momento de tu compra</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SERVICIO A DOMICILIO -->
+      <div style="background:var(--surface);padding:2.5rem 2rem;display:flex;flex-direction:column;justify-content:center;">
+        <p style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:1.25rem;">Servicio a domicilio</p>
+        <div style="border:1px solid var(--border);background:var(--bg);padding:2rem;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:var(--accent);line-height:1;margin-bottom:1rem;">🛵</div>
+          <p style="font-size:1.1rem;font-weight:600;color:var(--text);margin-bottom:0.5rem;">Llevamos tu pedido hasta tu puerta</p>
+          <p style="font-size:0.82rem;color:var(--muted);line-height:1.8;margin-bottom:1.5rem;">Realizamos envíos a domicilio dentro de la zona. Llama para conocer cobertura y tiempos de entrega.</p>
+          <a href="tel:+523285243317" style="display:inline-flex;align-items:center;gap:0.6rem;text-decoration:none;background:var(--accent);color:var(--bg);font-size:0.75rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.8rem 1.5rem;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            Pedir a domicilio
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Lonchería El Güero</div>
+    <div class="social-links">
+      <a href="https://www.tiktok.com/@_loncheriaelguero" target="_blank" class="social-link" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.16 8.16 0 0 0 4.77 1.52V6.75a4.85 4.85 0 0 1-1-.06z"/></svg>
+      </a>
+      <a href="https://www.facebook.com/RESTAURANTDECOMIDA" target="_blank" class="social-link" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/loncheriaelguero" target="_blank" class="social-link" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+      </a>
+    </div>
+    <p class="footer-copy">Carretera Tanhuato s/n · Vista Hermosa, Mich. · <a href="tel:+523285243317" style="color:var(--accent);text-decoration:none;">328 524 3317</a> · <a href="tel:+523511229510" style="color:var(--accent);text-decoration:none;">351 122 9510</a></p>
+  </footer>
+
+  <script>
+    // ── INDICADOR ABIERTO/CERRADO ──
+    (function() {
+      const badge = document.getElementById('statusBadge');
+      if (!badge) return;
+
+      // Horario: Lun-Sáb 7:00am - 5:00pm (hora México Centro UTC-6)
+      const ahora = new Date();
+      const offset = -6;
+      const utc = ahora.getTime() + ahora.getTimezoneOffset() * 60000;
+      const mx = new Date(utc + 3600000 * offset);
+      const dia = mx.getDay(); // 0=Dom, 1=Lun ... 6=Sáb
+      const hora = mx.getHours();
+      const minutos = mx.getMinutes();
+      const tiempoActual = hora * 60 + minutos;
+      const apertura = 7 * 60;  // 7:00am
+      const esSabado = dia === 6;
+      const cierreSemana = 17 * 60;  // 5:00pm Lun-Vie
+      const cierreSabado = 16 * 60;  // 4:00pm Sáb
+      const cierre = esSabado ? cierreSabado : cierreSemana;
+      const horaCierre = esSabado ? '4:00 pm' : '5:00 pm';
+
+      const esHorarioLaboral = dia >= 1 && dia <= 6;
+      const esDentroDeHorario = tiempoActual >= apertura && tiempoActual < cierre;
+      const estaAbierto = esHorarioLaboral && esDentroDeHorario;
+
+      if (estaAbierto) {
+        badge.className = 'status-badge abierto';
+        badge.innerHTML = `<span class="status-dot"></span> Abierto · Cierra a las ${horaCierre}`;
+      } else {
+        let proximaApertura = '';
+        if (dia === 0) proximaApertura = '· Abre el lunes 7:00 am';
+        else if (tiempoActual >= cierre) proximaApertura = dia === 6 ? '· Abre el lunes 7:00 am' : '· Abre mañana 7:00 am';
+        else proximaApertura = '· Abre hoy 7:00 am';
+        badge.className = 'status-badge cerrado';
+        badge.innerHTML = `<span class="status-dot"></span> Cerrado ${proximaApertura}`;
+      }
+    })();
+    function showTab(name) {
+      document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+      document.getElementById('tab-' + name).classList.add('active');
+      event.target.classList.add('active');
+    }
+
+    // ── MENÚ HAMBURGUESA ──
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      const hamburger = document.getElementById('hamburger');
+      menu.classList.toggle('open');
+      hamburger.classList.toggle('open');
+    }
+
+    function closeMenu() {
+      document.getElementById('mobileMenu').classList.remove('open');
+      document.getElementById('hamburger').classList.remove('open');
+    }
+
+    // ── CARRUSEL ──
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.carrusel-slide');
+    const track = document.getElementById('carruselTrack');
+    const dotsContainer = document.getElementById('carruselDots');
+    let autoplayTimer;
+
+    // Crear puntos
+    slides.forEach((_, i) => {
+      const dot = document.createElement('button');
+      dot.classList.add('carrusel-dot');
+      if (i === 0) dot.classList.add('active');
+      dot.addEventListener('click', () => irASlide(i));
+      dotsContainer.appendChild(dot);
+    });
+
+    function actualizarCarrusel() {
+      track.style.transform = `translateX(-${currentSlide * 100}%)`;
+      slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
+      document.querySelectorAll('.carrusel-dot').forEach((d, i) => d.classList.toggle('active', i === currentSlide));
+    }
+
+    function moverCarrusel(dir) {
+      currentSlide = (currentSlide + dir + slides.length) % slides.length;
+      actualizarCarrusel();
+      reiniciarAutoplay();
+    }
+
+    function irASlide(n) {
+      currentSlide = n;
+      actualizarCarrusel();
+      reiniciarAutoplay();
+    }
+
+    function reiniciarAutoplay() {
+      clearInterval(autoplayTimer);
+      autoplayTimer = setInterval(() => moverCarrusel(1), 3500);
+    }
+
+    // Iniciar
+    slides[0].classList.add('active');
+    reiniciarAutoplay();
+
+    // Swipe en móvil
+    let touchStartX = 0;
+    document.getElementById('carrusel').addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; });
+    document.getElementById('carrusel').addEventListener('touchend', e => {
+      const diff = touchStartX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 50) moverCarrusel(diff > 0 ? 1 : -1);
+    });
+  </script>
+</body>
+</html>
