@@ -19,7 +19,10 @@
   <meta property="og:type" content="restaurant"/>
   <meta property="og:title" content="Lonchería El Güero · Vista Hermosa, Michoacán"/>
   <meta property="og:description" content="Tortas, desayunos y platillos preparados al momento. Desde 2004 sirviendo con sabor. Servicio a domicilio disponible."/>
-  <meta property="og:image" content="foto-dia.webp"/>
+  <meta property="og:image" content="https://loncheriaelguero.com/og-image.jpg"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Lonchería El Güero, Vista Hermosa, Michoacán. Desde 2004."/>
   <meta property="og:url" content="https://loncheriaelguero.com"/>
   <meta property="og:locale" content="es_MX"/>
 
@@ -27,10 +30,14 @@
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Lonchería El Güero"/>
   <meta name="twitter:description" content="Tortas, desayunos y platillos. Vista Hermosa, Michoacán."/>
-  <meta name="twitter:image" content="foto-dia.webp"/>
+  <meta name="twitter:image" content="https://loncheriaelguero.com/og-image.jpg"/>
+  <meta name="theme-color" content="#0E0C0A"/>
 
-  <!-- Favicon SVG inline -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230D0D0D'/><text y='72' x='50' text-anchor='middle' font-size='58' font-family='Arial Black,sans-serif' font-weight='900' fill='%23E8A020'>EG</text></svg>"/>
+  <!-- Íconos -->
+  <link rel="icon" href="favicon.ico" sizes="any"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
+  <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+  <link rel="manifest" href="site.webmanifest"/>
 
   <!-- Schema.org JSON-LD (Google rich results) -->
   <script type="application/ld+json">
@@ -53,1868 +60,560 @@
       "latitude": 20.26623207113336,
       "longitude": -102.47097398480702
     },
-    "openingHours": ["Mo-Sa 07:00-17:00"],
+    "image": "https://loncheriaelguero.com/foto-dia.webp",
+    "logo": "https://loncheriaelguero.com/brand/icono.png",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "17:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "07:00",
+        "closes": "16:00"
+      }
+    ],
     "servesCuisine": "Mexicana",
+    "hasMenu": "https://loncheriaelguero.com/menu.html",
     "priceRange": "$100-$200",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.7",
-      "reviewCount": "4"
-    }
+    "hasMap": "https://www.google.com/maps?q=20.26623207113336,-102.47097398480702",
+    "sameAs": [
+      "https://www.facebook.com/RESTAURANTDECOMIDA",
+      "https://www.instagram.com/loncheriaelguero",
+      "https://www.tiktok.com/@_loncheriaelguero"
+    ]
   }
   </script>
 
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-    :root {
-      --bg: #0D0D0D;
-      --surface: #161616;
-      --border: #2a2a2a;
-      --text: #F0EDE8;
-      --muted: #7a7570;
-      --accent: #E8A020;
-      --accent-dim: rgba(232,160,32,0.12);
-      --white: #ffffff;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Outfit', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      overflow-x: hidden;
-    }
-
-    /* ── IMÁGENES Y MEDIOS SIEMPRE FLUIDOS ── */
-    img, video, picture, figure {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-width: 100%;
-      object-fit: cover;
-    }
-
-    /* Imágenes dentro de contenedores con altura fija */
-    .img-cover {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-
-    /* Imágenes hero (banner ancho completo) */
-    .img-hero {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      position: absolute;
-      top: 0; left: 0;
-    }
-
-    /* Contenedor de imagen con aspect ratio fijo */
-    .img-wrapper {
-      width: 100%;
-      overflow: hidden;
-    }
-    .img-wrapper img { width: 100%; height: auto; display: block; }
-
-    /* Aspect ratios útiles para banners/fotos */
-    .ratio-16-9  { aspect-ratio: 16/9; }
-    .ratio-4-3   { aspect-ratio: 4/3; }
-    .ratio-1-1   { aspect-ratio: 1/1; }
-    .ratio-3-2   { aspect-ratio: 3/2; }
-
-    /* ── NAV ── */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 1.25rem 3rem;
-      background: rgba(13,13,13,0.95);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(10px);
-    }
-
-    .nav-logo {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.6rem;
-      letter-spacing: 0.1em;
-      color: var(--accent);
-    }
-
-    .nav-links {
-      display: flex; gap: 2rem; list-style: none;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      font-size: 0.75rem;
-      font-weight: 500;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--muted);
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover { color: var(--text); }
-
-    .nav-cta {
-      display: flex; align-items: center; gap: 0.5rem;
-      text-decoration: none;
-      background: var(--accent);
-      color: var(--bg);
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 0.6rem 1.25rem;
-      transition: opacity 0.2s;
-    }
-
-    .nav-cta:hover { opacity: 0.88; }
-
-    /* ── HERO ── */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 0 3rem 5rem;
-      padding-top: 80px;
-      position: relative;
-      overflow: hidden;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .hero-bg-text {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(8rem, 20vw, 22rem);
-      color: rgba(255,255,255,0.018);
-      white-space: nowrap;
-      pointer-events: none;
-      letter-spacing: 0.05em;
-      user-select: none;
-    }
-
-    .hero-tag {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      font-size: 0.68rem; font-weight: 500;
-      letter-spacing: 0.2em; text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1.5rem;
-    }
-
-    .hero-tag::before {
-      content: ''; display: inline-block;
-      width: 28px; height: 1px;
-      background: var(--accent);
-    }
-
-    /* ── INDICADOR ABIERTO/CERRADO ── */
-    .status-badge {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      font-size: 0.65rem; font-weight: 500;
-      letter-spacing: 0.1em; text-transform: uppercase;
-      color: #22c55e;
-      border-left: 2px solid #22c55e;
-      padding-left: 0.6rem;
-      margin-bottom: 1rem;
-    }
-
-    .status-badge.cerrado {
-      color: #7a7570;
-      border-left-color: #7a7570;
-    }
-
-    .status-dot {
-      width: 5px; height: 5px;
-      border-radius: 50%;
-      background: #22c55e;
-      animation: blink 2s ease-in-out infinite;
-      flex-shrink: 0;
-    }
-
-    .cerrado .status-dot {
-      background: #7a7570;
-      animation: none;
-    }
-
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.2; }
-    }
-
-    .hero-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(4rem, 10vw, 10rem);
-      line-height: 0.9;
-      letter-spacing: 0.03em;
-      color: var(--text);
-      margin-bottom: 2.5rem;
-    }
-
-    .hero-title span { color: var(--accent); }
-
-    .hero-bottom {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 2rem;
-      flex-wrap: wrap;
-    }
-
-    .hero-desc {
-      font-size: 0.9rem;
-      line-height: 1.8;
-      color: var(--muted);
-      max-width: 38ch;
-    }
-
-    .hero-actions {
-      display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;
-    }
-
-    .btn-call {
-      display: inline-flex; align-items: center; gap: 0.6rem;
-      text-decoration: none;
-      background: var(--accent);
-      color: var(--bg);
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.9rem 1.8rem;
-      transition: opacity 0.2s, transform 0.2s;
-    }
-
-    .btn-call:hover { opacity: 0.9; transform: translateY(-2px); }
-
-    .btn-ghost {
-      display: inline-flex; align-items: center; gap: 0.6rem;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.78rem;
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.9rem 1.8rem;
-      transition: border-color 0.2s, color 0.2s;
-    }
-
-    .btn-ghost:hover { border-color: var(--text); color: var(--text); }
-
-    .hero-stat {
-      text-align: right;
-    }
-
-    .hero-stat-num {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 3.5rem;
-      color: var(--accent);
-      line-height: 1;
-    }
-
-    .hero-stat-label {
-      font-size: 0.65rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-
-    /* ── SECTION SHARED ── */
-    .section { padding: 6rem 3rem; border-bottom: 1px solid var(--border); }
-
-    .section-header {
-      display: flex; align-items: baseline; gap: 1rem;
-      margin-bottom: 3.5rem;
-    }
-
-    .section-num {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1rem;
-      color: var(--accent);
-      letter-spacing: 0.1em;
-    }
-
-    .section-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(2rem, 5vw, 4rem);
-      letter-spacing: 0.04em;
-      color: var(--text);
-    }
-
-    .section-line {
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-      margin-left: 1rem;
-    }
-
-    /* ── MENU ── */
-    #menu { background: var(--bg); }
-
-    .menu-intro {
-      max-width: 44ch;
-      font-size: 0.88rem;
-      line-height: 1.8;
-      color: var(--muted);
-      margin-bottom: 3rem;
-      margin-top: -1.5rem;
-    }
-
-    .menu-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1px;
-      background: var(--border);
-    }
-
-    .menu-item {
-      background: var(--bg);
-      padding: 2rem 1.75rem;
-      position: relative;
-      overflow: hidden;
-      transition: background 0.3s;
-      cursor: default;
-    }
-
-    .menu-item::before {
-      content: '';
-      position: absolute;
-      left: 0; top: 0; bottom: 0;
-      width: 3px;
-      background: var(--accent);
-      transform: scaleY(0);
-      transform-origin: bottom;
-      transition: transform 0.3s;
-    }
-
-    .menu-item:hover { background: var(--surface); }
-    .menu-item:hover::before { transform: scaleY(1); }
-
-    .menu-item-emoji {
-      font-size: 1.8rem;
-      margin-bottom: 1rem;
-      display: block;
-    }
-
-    .menu-item-name {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.5rem;
-      letter-spacing: 0.05em;
-      color: var(--text);
-      margin-bottom: 0.4rem;
-    }
-
-    .menu-item-desc {
-      font-size: 0.78rem;
-      line-height: 1.7;
-      color: var(--muted);
-    }
-
-    .menu-item-badge {
-      position: absolute;
-      top: 1.25rem; right: 1.25rem;
-      background: var(--accent-dim);
-      color: var(--accent);
-      font-size: 0.6rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      padding: 0.25rem 0.6rem;
-    }
-
-    /* ── MENU TABS ── */
-    .menu-tabs {
-      display: flex; gap: 0; margin-bottom: 2.5rem;
-      border: 1px solid var(--border);
-      overflow-x: auto; scrollbar-width: none;
-    }
-    .menu-tabs::-webkit-scrollbar { display: none; }
-    .menu-tab {
-      padding: 0.75rem 1.5rem;
-      font-size: 0.7rem; font-weight: 600;
-      letter-spacing: 0.14em; text-transform: uppercase;
-      color: var(--muted); cursor: pointer;
-      border: none; background: transparent;
-      border-right: 1px solid var(--border);
-      transition: background 0.2s, color 0.2s;
-      white-space: nowrap; font-family: 'Outfit', sans-serif;
-    }
-    .menu-tab:last-child { border-right: none; }
-    .menu-tab.active { background: var(--accent); color: var(--bg); }
-    .menu-tab:hover:not(.active) { background: var(--surface); color: var(--text); }
-    .menu-panel { display: none; }
-    .menu-panel.active { display: block; }
-    .menu-category { margin-bottom: 2.5rem; }
-    .menu-category-title {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.1rem; letter-spacing: 0.1em;
-      color: var(--accent); margin-bottom: 1rem;
-      padding-bottom: 0.5rem; border-bottom: 1px solid var(--border);
-    }
-    .menu-list-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-      gap: 0.4rem 2rem;
-    }
-    .menu-list-item {
-      display: flex; align-items: center; gap: 0.6rem;
-      font-size: 0.85rem; color: var(--text);
-      padding: 0.35rem 0;
-      border-bottom: 1px solid rgba(255,255,255,0.04);
-    }
-    .menu-list-item::before {
-      content: ''; width: 5px; height: 5px;
-      border-radius: 50%; background: var(--accent); flex-shrink: 0;
-    }
-    .menu-subcategory {
-      font-size: 0.7rem; font-weight: 600;
-      letter-spacing: 0.1em; text-transform: uppercase;
-      color: var(--muted); margin: 1.25rem 0 0.6rem;
-    }
-
-    /* ── CARRUSEL ── */
-    .carrusel {
-      position: relative;
-      width: 100%;
-      overflow: hidden;
-      background: #000;
-      margin-top: 3px;
-    }
-
-    .carrusel-track {
-      display: flex;
-      transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-      will-change: transform;
-    }
-
-    .carrusel-slide {
-      min-width: 100%;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .carrusel-slide img {
-      width: 100%;
-      height: 480px;
-      object-fit: cover;
-      object-position: center 40%;
-      display: block;
-      filter: brightness(0.9) contrast(1.05) saturate(1.1);
-      transition: transform 6s ease;
-      image-rendering: -webkit-optimize-contrast;
-    }
-
-    .carrusel-slide.active img {
-      transform: scale(1.04);
-    }
-
-    .carrusel-overlay {
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      padding: 3rem 2.5rem 2rem;
-      background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 100%);
-    }
-
-    .carrusel-label {
-      font-size: 0.65rem;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 0.4rem;
-    }
-
-    .carrusel-caption {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(1.8rem, 4vw, 3rem);
-      color: #fff;
-      letter-spacing: 0.04em;
-      line-height: 1;
-    }
-
-    .carrusel-btn {
-      position: absolute;
-      top: 50%; transform: translateY(-50%);
-      width: 44px; height: 44px;
-      background: transparent;
-      border: none;
-      cursor: pointer;
-      z-index: 10;
-      display: flex; align-items: center; justify-content: center;
-      transition: transform 0.2s;
-      padding: 0;
-    }
-
-    .carrusel-btn:hover { transform: translateY(-50%) scale(1.15); }
-
-    .carrusel-prev { left: 1rem; }
-    .carrusel-next { right: 1rem; }
-
-    .carrusel-dots {
-      position: absolute;
-      bottom: 1.25rem;
-      right: 1.5rem;
-      display: flex;
-      gap: 0.5rem;
-      z-index: 10;
-    }
-
-    .carrusel-dot {
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.4);
-      cursor: pointer;
-      transition: background 0.3s, transform 0.3s;
-      border: none;
-    }
-
-    .carrusel-dot.active {
-      background: var(--accent);
-      transform: scale(1.3);
-    }
-
-    @media (max-width: 768px) {
-      .carrusel-slide img { height: 320px; }
-      .carrusel-caption { font-size: 1.6rem; }
-      .carrusel-btn { width: 38px; height: 38px; font-size: 1rem; }
-    }
-    #referencia { background: var(--surface); }
-
-    .ref-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3px;
-      margin-bottom: 3px;
-    }
-
-    .ref-video-row {
-      display: grid;
-      grid-template-columns: 1fr;
-    }
-
-    .ref-item {
-      position: relative;
-      overflow: hidden;
-      background: var(--bg);
-    }
-
-    .ref-item img {
-      width: 100%;
-      height: 280px;
-      object-fit: cover;
-      object-position: center 30%;
-      display: block;
-      filter: brightness(0.95) contrast(1.05) saturate(1.1);
-      transition: transform 0.5s ease, filter 0.4s ease;
-      image-rendering: -webkit-optimize-contrast;
-    }
-
-    .ref-item:hover img {
-      transform: scale(1.04);
-      filter: brightness(1.05) contrast(1.1) saturate(1.2);
-    }
-
-    .ref-item-overlay {
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      padding: 1rem 1.25rem;
-      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
-    }
-
-    .ref-item-label {
-      font-size: 0.6rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .ref-item-name {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.3rem;
-      color: #fff;
-      letter-spacing: 0.04em;
-      line-height: 1.1;
-    }
-
-    .ref-video {
-      width: 100%;
-      position: relative;
-      background: #000;
-      overflow: hidden;
-      margin-top: 3px;
-    }
-
-    .ref-video video {
-      width: 100%;
-      height: 560px;
-      object-fit: cover;
-      object-position: center;
-      display: block;
-      filter: brightness(0.92) contrast(1.08) saturate(1.15);
-      transition: filter 0.4s ease;
-    }
-
-    .ref-video:hover video {
-      filter: brightness(1) contrast(1.1) saturate(1.2);
-    }
-
-    /* Gradiente superior e inferior sobre el video */
-    .ref-video::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 120px;
-      background: linear-gradient(to bottom, rgba(13,13,13,0.6), transparent);
-      z-index: 1;
-      pointer-events: none;
-    }
-
-    .ref-video::after {
-      content: '';
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      height: 120px;
-      background: linear-gradient(to top, rgba(13,13,13,0.7), transparent);
-      z-index: 1;
-      pointer-events: none;
-    }
-
-    .ref-video-label {
-      position: absolute;
-      top: 1.5rem; left: 1.5rem;
-      background: var(--accent);
-      color: var(--bg);
-      font-size: 0.62rem;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      padding: 0.35rem 0.85rem;
-      z-index: 2;
-    }
-
-    /* Título grande sobre el video */
-    .ref-video-title {
-      position: absolute;
-      bottom: 2rem; left: 2rem;
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    .ref-video-title p {
-      font-size: 0.62rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 0.3rem;
-    }
-
-    .ref-video-title h3 {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(2rem, 5vw, 3.5rem);
-      color: #fff;
-      letter-spacing: 0.04em;
-      line-height: 1;
-    }
-
-    @media (max-width: 768px) {
-      .ref-video video { height: 320px; }
-      .ref-video-title h3 { font-size: 2rem; }
-    }
-
-    .ref-video-label {
-      position: absolute;
-      top: 1.25rem; left: 1.25rem;
-      background: var(--accent);
-      color: var(--bg);
-      font-size: 0.62rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      padding: 0.3rem 0.75rem;
-    }
-
-    @media (max-width: 768px) {
-      .ref-grid { grid-template-columns: 1fr; }
-      .ref-item img { height: 220px; }
-      .ref-video video { max-height: 300px; }
-      .ref-video-grid { grid-template-columns: 1fr !important; }
-      #referencia div[style*="grid-template-columns:1fr 1fr 1fr"] {
-        grid-template-columns: 1fr !important;
-      }
-    }
-    #galeria { background: var(--bg); overflow: hidden; padding: 0; }
-
-    .galeria-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      grid-template-rows: 300px 300px;
-      gap: 3px;
-    }
-
-    .galeria-item {
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* Foto grande ocupa 2 filas y 2 columnas */
-    .galeria-item.large {
-      grid-column: span 2;
-      grid-row: span 2;
-    }
-
-    .galeria-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-      display: block;
-      transition: transform 0.5s ease, filter 0.4s ease;
-      filter: brightness(0.9) contrast(1.05) saturate(1.1);
-      image-rendering: -webkit-optimize-contrast;
-    }
-
-    .galeria-item:hover img {
-      transform: scale(1.05);
-      filter: brightness(1);
-    }
-
-    .galeria-overlay {
-      position: absolute;
-      bottom: 0; left: 0; right: 0;
-      padding: 1.5rem;
-      background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.3s;
-    }
-
-    .galeria-item:hover .galeria-overlay { opacity: 1; }
-
-    /* Overlay siempre visible en la foto grande */
-    .galeria-item.large .galeria-overlay { opacity: 1; }
-
-    .galeria-label {
-      font-size: 0.6rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 0.25rem;
-    }
-
-    .galeria-caption {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.6rem;
-      color: #fff;
-      letter-spacing: 0.04em;
-      line-height: 1;
-    }
-
-    @media (max-width: 768px) {
-      .galeria-grid {
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: 200px 200px;
-      }
-      .galeria-item.large {
-        grid-column: span 2;
-        grid-row: span 1;
-      }
-      .galeria-overlay { opacity: 1; }
-    }
-
-    @media (max-width: 480px) {
-      .galeria-grid {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto;
-      }
-      .galeria-item, .galeria-item.large {
-        grid-column: span 1;
-        grid-row: span 1;
-        min-height: 220px;
-      }
-    }
-
-    .rating-hero {
-      display: flex;
-      align-items: center;
-      gap: 3rem;
-      margin-bottom: 3rem;
-      padding: 2.5rem;
-      border: 1px solid var(--border);
-      flex-wrap: wrap;
-    }
-
-    .rating-big {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 6rem;
-      color: var(--accent);
-      line-height: 1;
-    }
-
-    .rating-stars {
-      display: flex; gap: 4px; margin-bottom: 0.5rem;
-    }
-
-    .star { color: var(--accent); font-size: 1.3rem; }
-    .star.half { opacity: 0.5; }
-
-    .rating-count {
-      font-size: 0.78rem;
-      color: var(--muted);
-      letter-spacing: 0.06em;
-    }
-
-    .rating-source {
-      margin-left: auto;
-      text-align: right;
-    }
-
-    .rating-source-name {
-      font-size: 0.68rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 0.3rem;
-    }
-
-    .rating-source-logo {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.4rem;
-      color: var(--text);
-      letter-spacing: 0.08em;
-    }
-
-    .reviews-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1px;
-      background: var(--border);
-    }
-
-    .review-card {
-      background: var(--surface);
-      padding: 1.75rem;
-      transition: background 0.2s;
-    }
-
-    .review-card:hover { background: #1d1d1d; }
-
-    .review-stars { display: flex; gap: 3px; margin-bottom: 1rem; }
-    .review-star { color: var(--accent); font-size: 0.85rem; }
-
-    .review-text {
-      font-size: 0.83rem;
-      line-height: 1.75;
-      color: var(--text);
-      margin-bottom: 1.25rem;
-      font-style: italic;
-    }
-
-    .review-author {
-      display: flex; align-items: center; gap: 0.75rem;
-    }
-
-    .review-avatar {
-      width: 32px; height: 32px; border-radius: 50%;
-      background: var(--accent-dim);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 0.75rem; font-weight: 600; color: var(--accent);
-      flex-shrink: 0;
-    }
-
-    .review-name {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text);
-    }
-
-    .review-date {
-      font-size: 0.68rem;
-      color: var(--muted);
-    }
-
-    /* ── CÓMO LLEGAR ── */
-    #llegar { background: var(--bg); }
-
-    .llegar-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.4fr;
-      gap: 3rem;
-      align-items: start;
-    }
-
-    .llegar-info { display: flex; flex-direction: column; gap: 2rem; }
-
-    .info-block { border-left: 2px solid var(--accent); padding-left: 1.25rem; }
-
-    .info-block-label {
-      font-size: 0.62rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 0.4rem;
-    }
-
-    .info-block-value {
-      font-size: 0.95rem;
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    .info-block-sub {
-      font-size: 0.75rem;
-      color: var(--muted);
-      margin-top: 0.2rem;
-    }
-
-    .map-embed {
-      width: 100%;
-      aspect-ratio: 16/10;
-      border: 1px solid var(--border);
-      overflow: hidden;
-      position: relative;
-    }
-
-    .map-embed iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      filter: grayscale(80%) invert(90%) contrast(90%);
-      display: block;
-    }
-
-    .map-overlay-btn {
-      position: absolute;
-      bottom: 1rem; right: 1rem;
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      background: var(--accent);
-      color: var(--bg);
-      text-decoration: none;
-      font-size: 0.68rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      padding: 0.6rem 1rem;
-      transition: opacity 0.2s;
-      z-index: 2;
-    }
-
-    .map-overlay-btn:hover { opacity: 0.88; }
-
-    /* ── TELEFONO FLOTANTE ── */
-    .tel-bar {
-      position: fixed;
-      bottom: 1.5rem; right: 1.5rem;
-      z-index: 200;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-
-    .tel-btn {
-      display: flex; align-items: center; gap: 0.75rem;
-      text-decoration: none;
-      background: var(--accent);
-      color: var(--bg);
-      padding: 0.85rem 1.5rem;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      box-shadow: 0 8px 32px rgba(232,160,32,0.35);
-      transition: transform 0.2s, box-shadow 0.2s;
-      animation: pulse 2.5s ease-in-out infinite;
-      white-space: nowrap;
-    }
-
-    .tel-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 40px rgba(232,160,32,0.5);
-    }
-
-    /* Texto del botón — visible en desktop, oculto en móvil */
-    .tel-btn-label { display: inline; }
-
-    @keyframes pulse {
-      0%, 100% { box-shadow: 0 8px 32px rgba(232,160,32,0.35); }
-      50% { box-shadow: 0 8px 40px rgba(232,160,32,0.6); }
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      background: var(--surface);
-      padding: 2rem 3rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1px solid var(--border);
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-
-    .footer-logo {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.3rem;
-      letter-spacing: 0.1em;
-      color: var(--accent);
-    }
-
-    .footer-copy {
-      font-size: 0.7rem;
-      color: var(--muted);
-      letter-spacing: 0.06em;
-    }
-
-    /* ── REDES SOCIALES ── */
-    .social-links {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .social-link {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      width: 36px;
-      height: 36px;
-      border: 1px solid var(--border);
-      color: var(--muted);
-      text-decoration: none;
-      transition: border-color 0.2s, color 0.2s, background 0.2s;
-    }
-
-    .social-link:hover { border-color: var(--accent); color: var(--accent); }
-
-    .social-link svg { width: 16px; height: 16px; flex-shrink: 0; }
-
-    /* ── HAMBURGER MENU ── */
-    .nav-hamburger {
-      display: none;
-      flex-direction: column;
-      gap: 5px;
-      cursor: pointer;
-      padding: 4px;
-      background: none;
-      border: none;
-    }
-    .nav-hamburger span {
-      display: block;
-      width: 24px;
-      height: 2px;
-      background: var(--text);
-      transition: all 0.3s;
-    }
-    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-    .nav-mobile-menu {
-      display: none;
-      position: fixed;
-      top: 60px; left: 0; right: 0;
-      background: rgba(13,13,13,0.98);
-      border-bottom: 1px solid var(--border);
-      padding: 1.5rem;
-      z-index: 99;
-      flex-direction: column;
-      gap: 0;
-    }
-    .nav-mobile-menu.open { display: flex; }
-    .nav-mobile-menu a {
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-      padding: 1rem 0;
-      border-bottom: 1px solid var(--border);
-      transition: color 0.2s;
-    }
-    .nav-mobile-menu a:last-child { border-bottom: none; }
-    .nav-mobile-menu a:hover { color: var(--accent); }
-
-    /* ── TABLET (768px - 1024px) ── */
-    @media (max-width: 1024px) {
-      nav { padding: 1rem 2rem; }
-      .nav-links { gap: 1.25rem; }
-      .nav-links a { font-size: 0.68rem; }
-      .hero { padding: 0 2rem 4rem; padding-top: 80px; }
-      .section { padding: 5rem 2rem; }
-      .llegar-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
-      .rating-hero { gap: 1.5rem; padding: 1.75rem; }
-      footer { padding: 2rem; }
-    }
-
-    /* ── MOBILE (max 768px) ── */
-    @media (max-width: 768px) {
-      /* NAV */
-      nav { padding: 1rem 1.25rem; }
-      .nav-links { display: none; }
-      .nav-cta { display: none; }
-      .nav-hamburger { display: flex; }
-
-      /* HERO */
-      .hero {
-        padding: 0 1.25rem 3rem;
-        padding-top: 70px;
-        min-height: 100svh;
-      }
-      .hero-title { font-size: clamp(3rem, 14vw, 5rem); margin-bottom: 1.5rem; }
-      .hero-tag { font-size: 0.6rem; }
-      .hero-bottom { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
-      .hero-desc { max-width: 100%; font-size: 0.85rem; }
-      .hero-actions { width: 100%; }
-      .btn-call, .btn-ghost { width: 100%; justify-content: center; padding: 1rem; }
-      .hero-stat { align-self: flex-end; }
-      .hero-stat-num { font-size: 2.5rem; }
-
-      /* SECTIONS */
-      .section { padding: 3.5rem 1.25rem; }
-      .section-header { margin-bottom: 2rem; }
-      .section-title { font-size: clamp(1.8rem, 8vw, 2.5rem); }
-
-      /* MENU */
-      .menu-intro { max-width: 100%; margin-bottom: 1.5rem; }
-      .menu-tabs { overflow-x: auto; }
-      .menu-tab { padding: 0.65rem 1rem; font-size: 0.65rem; }
-      .menu-list-grid { grid-template-columns: 1fr 1fr; gap: 0.3rem 1rem; }
-      .menu-list-item { font-size: 0.8rem; }
-
-      /* RESEÑAS */
-      .rating-hero {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 1rem;
-        padding: 1.25rem;
-      }
-      .rating-source { margin-left: 0; text-align: left; }
-      .rating-big { font-size: 4rem; }
-      .reviews-grid { grid-template-columns: 1fr; }
-
-      /* CÓMO LLEGAR */
-      .llegar-grid { grid-template-columns: 1fr; gap: 2rem; }
-      .map-embed { aspect-ratio: 4/3; }
-      .info-block-value { font-size: 0.9rem; }
-
-      /* BOTÓN FLOTANTE — solo ícono en móvil */
-      .tel-bar { bottom: 1rem; right: 1rem; left: auto; flex-direction: column; gap: 0.5rem; }
-      .tel-btn { width: 48px; height: 48px; padding: 0; border-radius: 50%; justify-content: center; animation: none; }
-      .tel-btn-label { display: none; }
-
-      /* SERVICIOS */
-      #servicios .section-header { margin-bottom: 2rem; }
-      #servicios > div[style*="grid"] { grid-template-columns: 1fr !important; }
-
-      /* FOOTER */
-      footer {
-        padding: 1.5rem 1.25rem;
-        flex-direction: column;
-        text-align: center;
-        gap: 0.5rem;
-        padding-bottom: 8rem; /* espacio para botones flotantes */
-      }
-    }
-
-    /* ── MOBILE PEQUEÑO (max 380px) ── */
-    @media (max-width: 380px) {
-      .hero-title { font-size: clamp(2.5rem, 13vw, 3.5rem); }
-      .menu-list-grid { grid-template-columns: 1fr; }
-      .menu-tab { padding: 0.6rem 0.75rem; font-size: 0.6rem; }
-    }
-  </style>
+  <link rel="preload" href="fonts/bebas-neue-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="expect" href="#recomendados" blocking="render"/>
+  <script>
+    // Regreso del menú a inicio: la foto del menú vuelve a su tarjeta de "Recomendados" (shared element)
+    addEventListener('pagereveal', function (e) {
+      var from = window.navigation && navigation.activation && navigation.activation.from;
+      if (!e.viewTransition || !from || !/\/menu\.html/.test(from.url)) return;
+      var img = document.querySelector('.reco-card[href="menu.html' + new URL(from.url).hash + '"] img');
+      if (!img) return;
+      img.style.viewTransitionName = 'menu-photo';
+      e.viewTransition.finished.catch(function () {}).finally(function () { img.style.viewTransitionName = ''; });
+    });
+  </script>
 </head>
 <body>
 
-  <!-- FLOATING CALL BUTTON -->
-  <div class="tel-bar">
-    <a href="tel:+523285243317" class="tel-btn">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
-      </svg>
-      <span class="tel-btn-label">328 524 3317</span>
+  <!-- ÍCONOS SVG (sprite) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></symbol>
+    <symbol id="i-cash" viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><path d="M20 4H4c-1.11 0-2 .89-2 2v12c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></symbol>
+    <symbol id="i-invoice" viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zm-2 8l-3-3 1.41-1.41L10 14.17l4.59-4.58L16 11l-6 6z"/></symbol>
+    <symbol id="i-scooter" viewBox="0 0 24 24"><path d="M19 7c0-1.1-.9-2-2-2h-3v2h3v2.65L13.52 14H10V9H6c-2.21 0-4 1.79-4 4v3h2c0 1.66 1.34 3 3 3s3-1.34 3-3h4.48L19 10.35V7zM7 17c-.55 0-1-.45-1-1h2c0 .55-.45 1-1 1z"/><path d="M5 6h5v2H5zm14 7c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3zm0 4c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M7.17 17q-1.55 0-2.36-1.1T4 13.2q0-2.1 1.2-4.08T8.6 6l1.15 1.2q-1.3.9-2.03 1.95T7 11.2q.15-.05.4-.05 1.05 0 1.78.73T9.9 13.7q0 1.4-.8 2.35T7.17 17Zm9 0q-1.55 0-2.36-1.1T13 13.2q0-2.1 1.2-4.08T17.6 6l1.15 1.2q-1.3.9-2.03 1.95T16 11.2q.15-.05.4-.05 1.05 0 1.78.73t.72 1.82q0 1.4-.8 2.35T16.17 17Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18.3 5.71 12 12.01l-6.3-6.3-1.41 1.41 6.3 6.3-6.3 6.29 1.41 1.42 6.3-6.3 6.29 6.3 1.42-1.42-6.3-6.29 6.3-6.3z"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M8.1 13.34 10.93 10.5 3.91 3.5a4.008 4.008 0 0 0 0 5.66l4.19 4.18zm6.78-1.81c1.53.71 3.68.21 5.27-1.38 1.91-1.91 2.28-4.65.81-6.12-1.46-1.46-4.2-1.1-6.12.81-1.59 1.59-2.09 3.74-1.38 5.27L3.7 19.87l1.41 1.41L12 14.41l6.88 6.88 1.41-1.41L13.41 13l1.47-1.47z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></symbol>
+    <symbol id="i-nav" viewBox="0 0 24 24"><path d="M21.71 11.29l-9-9a.996.996 0 0 0-1.41 0l-9 9a.996.996 0 0 0 0 1.41l9 9c.39.39 1.02.39 1.41 0l9-9a.996.996 0 0 0 0-1.41zM14 14.5V12h-4v3H8v-4c0-.55.45-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.16 8.16 0 0 0 4.77 1.52V6.75a4.85 4.85 0 0 1-1-.06z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></symbol>
+  </svg>
+
+  <a href="#inicio" class="skip-link">Saltar al contenido</a>
+
+  <!-- ACCIONES RÁPIDAS: botón flotante en escritorio, barra inferior en móvil -->
+  <div class="action-bar">
+    <a href="menu.html" class="action-btn secondary">
+      <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+      <span class="action-label">Menú</span>
     </a>
-    <a href="tel:+523511229510" class="tel-btn" style="background:var(--surface);border:1px solid var(--accent);color:var(--accent);box-shadow:none;animation:none;">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/>
-      </svg>
-      <span class="tel-btn-label">351 122 9510</span>
+    <a href="tel:+523285243317" class="action-btn call" aria-label="Llamar al 328 524 3317">
+      <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+      <span class="action-label"><span class="only-desktop">328 524 3317</span><span class="only-mobile">Llamar</span></span>
+    </a>
+    <a href="#llegar" class="action-btn secondary">
+      <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+      <span class="action-label">Llegar</span>
     </a>
   </div>
 
   <!-- NAV -->
-  <nav>
-    <div class="nav-logo">El Güero</div>
+  <nav aria-label="Principal">
+    <a href="#inicio" class="nav-logo"><img src="brand/logo-texto.png" width="311" height="147" alt="Lonchería El Güero"/></a>
     <ul class="nav-links">
-      <li><a href="#menu">Menú</a></li>
-      <li><a href="#referencia">Platillos</a></li>
-      <li><a href="#galeria">Galería</a></li>
+      <li><a href="menu.html">Menú</a></li>
       <li><a href="#valoraciones">Reseñas</a></li>
+      <li><a href="#galeria">Galería</a></li>
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#llegar">Cómo llegar</a></li>
     </ul>
-    <a href="tel:+523285243317" class="nav-cta">
-      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    <a href="tel:+523285243317" class="btn btn-primary nav-cta">
+      <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
       328 524 3317
     </a>
-    <button class="nav-hamburger" onclick="toggleMenu()" id="hamburger" aria-label="Menú">
+    <button class="nav-hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
     </button>
   </nav>
 
-  <!-- MOBILE MENU -->
+  <!-- MENÚ MÓVIL -->
   <div class="nav-mobile-menu" id="mobileMenu">
-    <a href="#menu" onclick="closeMenu()">Menú</a>
-    <a href="#referencia" onclick="closeMenu()">Platillos</a>
-    <a href="#galeria" onclick="closeMenu()">Galería</a>
-    <a href="#valoraciones" onclick="closeMenu()">Reseñas</a>
-    <a href="#servicios" onclick="closeMenu()">Servicios</a>
-    <a href="#llegar" onclick="closeMenu()">Cómo llegar</a>
-    <a href="tel:+523285243317" style="color:var(--accent);margin-top:0.5rem;">📞 328 524 3317</a>
-    <a href="tel:+523511229510" style="color:var(--muted);">📱 351 122 9510</a>
-    <div style="display:flex;gap:0.75rem;padding:1rem 0;border-top:1px solid var(--border);margin-top:0.5rem;">
-      <a href="https://www.tiktok.com/@_loncheriaelguero" target="_blank" class="social-link" aria-label="TikTok">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.16 8.16 0 0 0 4.77 1.52V6.75a4.85 4.85 0 0 1-1-.06z"/></svg>
-      </a>
-      <a href="https://www.facebook.com/RESTAURANTDECOMIDA" target="_blank" class="social-link" aria-label="Facebook">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-      </a>
-      <a href="https://www.instagram.com/loncheriaelguero" target="_blank" class="social-link" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
-      </a>
+    <a href="menu.html">Menú</a>
+    <a href="#valoraciones">Reseñas</a>
+    <a href="#galeria">Galería</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#llegar">Cómo llegar</a>
+    <a href="tel:+523285243317" class="mobile-phone"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> 328 524 3317</a>
+    <a href="tel:+523511229510" class="mobile-phone"><svg class="icon" aria-hidden="true"><use href="#i-mobile"/></svg> 351 122 9510</a>
+    <div class="social-row compact">
+          <a href="https://www.facebook.com/RESTAURANTDECOMIDA" target="_blank" rel="noopener" class="social-btn facebook" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span>Facebook</span></a>
+          <a href="https://www.instagram.com/loncheriaelguero" target="_blank" rel="noopener" class="social-btn instagram" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram</span></a>
+          <a href="https://www.tiktok.com/@_loncheriaelguero" target="_blank" rel="noopener" class="social-btn tiktok" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span>TikTok</span></a>
     </div>
   </div>
 
+  <main id="inicio">
+
   <!-- HERO -->
-  <!-- 
-    PARA AGREGAR UNA IMAGEN DE FONDO AL HERO:
-    Pon tu imagen en la carpeta public/ y agrega esto dentro de .hero:
-    <img src="tu-imagen.jpg" class="img-hero" alt="Lonchería El Güero">
-    Asegúrate que .hero tenga: position: relative; overflow: hidden;
-  -->
   <section class="hero">
-    <div class="hero-bg-text">GÜERO</div>
-    <div class="hero-tag">Lonchería · Vista Hermosa, Michoacán</div>
-    <div id="statusBadge" class="status-badge"></div>
-    <h1 class="hero-title">
-      Lonchería<br><span>El Güero</span>
-    </h1>
-    <div class="hero-bottom">
-      <p class="hero-desc">Tortas, sabor de siempre. Preparadas al momento con ingredientes frescos. La lonchería de confianza en Vista Hermosa.</p>
+    <div class="hero-bg-text" aria-hidden="true">GÜERO</div>
+
+    <div class="hero-copy">
+      <p class="eyebrow">Lonchería · Vista Hermosa, Michoacán</p>
+      <p class="status-badge" data-status role="status"></p>
+      <h1 class="hero-title"><span class="hero-line"><span>Lonchería</span></span> <span class="hero-line hero-line-accent"><span>El Güero</span></span></h1>
+      <p class="hero-desc">Tortas, desayunos y comida casera preparados al momento con ingredientes frescos. Más de 20 años atendiendo a Vista Hermosa y a quienes van de paso por la carretera.</p>
       <div class="hero-actions">
-        <a href="tel:+523285243317" class="btn-call">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        <a href="tel:+523285243317" class="btn btn-primary">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
           Hacer un pedido
         </a>
-        <a href="#menu" class="btn-ghost">Ver menú ↓</a>
+        <a href="menu.html" class="btn btn-ghost">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+          Ver menú
+        </a>
       </div>
+    </div>
+
+    <div class="hero-media">
+      <div class="hero-media-frame" aria-hidden="true"></div>
+      <img src="foto-dia.webp" srcset="foto-dia-640.webp 640w, foto-dia.webp 1280w" sizes="(max-width: 768px) 100vw, 40vw" width="1280" height="1056" alt="Fachada de Lonchería El Güero en Vista Hermosa" fetchpriority="high"/>
       <div class="hero-stat">
-        <div class="hero-stat-num">4.7</div>
-        <div class="hero-stat-label">★ en Google</div>
+        <div class="hero-stat-num" data-count="4.7">4.7</div>
+        <div class="hero-stat-label"><span class="stars" aria-hidden="true">★★★★★</span>en Google</div>
       </div>
     </div>
   </section>
 
-  <!-- MENU -->
-  <section id="menu" class="section">
-    <div class="section-header">
+  <!-- DATOS CLAVE -->
+  <section class="stats" aria-label="Datos de la lonchería">
+    <div class="stat reveal">
+      <span class="stat-icon" data-anim="clock"><svg class="icon icon-clock" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><line class="clock-hour" x1="12" y1="12" x2="12" y2="7.5"/><line class="clock-min" x1="12" y1="12" x2="15.5" y2="14"/></svg></span>
+      <div><p class="stat-value">Desde 2004</p><p class="stat-label">Más de 20 años de sabor</p></div>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-icon" data-anim="star"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></span>
+      <div><p class="stat-value">4.7 en Google</p><p class="stat-label">Calificación de clientes</p></div>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-icon" data-anim="scooter"><span class="domicilio-lines" aria-hidden="true"></span><svg class="icon" aria-hidden="true"><use href="#i-scooter"/></svg></span>
+      <div><p class="stat-value">A domicilio</p><p class="stat-label">Pide por teléfono</p></div>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-icon" data-anim="invoice"><svg class="icon" aria-hidden="true"><use href="#i-invoice"/></svg></span>
+      <div><p class="stat-value">Facturamos</p><p class="stat-label">Efectivo, tarjeta y transferencia</p></div>
+    </div>
+  </section>
+
+  <!-- RECOMENDADOS -->
+  <section id="recomendados" class="section">
+    <div class="section-header reveal">
       <span class="section-num">01</span>
-      <h2 class="section-title">Menú</h2>
+      <h2 class="section-title">Recomendados de la casa</h2>
       <div class="section-line"></div>
     </div>
-    <p class="menu-intro">Desde 2004 sirviendo con sabor. Todo preparado al momento con ingredientes frescos.</p>
+    <p class="section-intro reveal">Si es tu primera vez, empieza por alguno de estos.</p>
 
-    <div class="menu-tabs">
-      <button class="menu-tab active" onclick="showTab('tortas')">Tortas</button>
-      <button class="menu-tab" onclick="showTab('desayunos')">Desayunos</button>
-      <button class="menu-tab" onclick="showTab('platillos')">Platillos</button>
-      <button class="menu-tab" onclick="showTab('otros')">Otros</button>
-      <button class="menu-tab" onclick="showTab('bebidas')">Bebidas</button>
-    </div>
-
-    <!-- TORTAS -->
-    <div id="tab-tortas" class="menu-panel active">
-      <div class="menu-list-grid">
-        <div class="menu-list-item">Especial</div>
-        <div class="menu-list-item">Cubana</div>
-        <div class="menu-list-item">Hawaiana</div>
-        <div class="menu-list-item">Mexicana</div>
-        <div class="menu-list-item">Milanesa de res</div>
-        <div class="menu-list-item">Milanesa de pollo</div>
-        <div class="menu-list-item">Asada</div>
-        <div class="menu-list-item">Pierna</div>
-        <div class="menu-list-item">Adobada</div>
-        <div class="menu-list-item">Chorizo</div>
-        <div class="menu-list-item">Tinga</div>
-        <div class="menu-list-item">Molida</div>
-        <div class="menu-list-item">Salchicha</div>
-        <div class="menu-list-item">Jamón</div>
-        <div class="menu-list-item">Panela</div>
-      </div>
-    </div>
-
-    <!-- DESAYUNOS -->
-    <div id="tab-desayunos" class="menu-panel">
-      <div class="menu-category">
-        <p class="menu-subcategory">Huevos con</p>
-        <div class="menu-list-grid">
-          <div class="menu-list-item">Jamón</div>
-          <div class="menu-list-item">Salchicha</div>
-          <div class="menu-list-item">Tocino</div>
-          <div class="menu-list-item">Chorizo</div>
-          <div class="menu-list-item">A la mexicana</div>
-          <div class="menu-list-item">Rancheros</div>
-          <div class="menu-list-item">Revueltos</div>
-          <div class="menu-list-item">Omelette</div>
+    <div class="reco-grid">
+      <a href="menu.html#tortas" class="reco-card reveal">
+        <div class="reco-media">
+          <img src="platillo-torta.webp" srcset="platillo-torta-640.webp 640w, platillo-torta.webp 960w" sizes="(max-width: 768px) 100vw, 33vw" width="960" height="1280" alt="Torta preparada al momento" loading="lazy"/>
+          <span class="reco-badge">Favorita</span>
         </div>
-      </div>
-      <div class="menu-category">
-        <p class="menu-subcategory">Chilaquiles</p>
-        <div class="menu-list-grid">
-          <div class="menu-list-item">Rojos</div>
-          <div class="menu-list-item">Verdes</div>
+        <div class="reco-body">
+          <h3 class="reco-title">Torta cubana</h3>
+          <p class="reco-text">“Muy buena comida, sobre todo los lonches cubanos.” — Reseña en Google</p>
+          <span class="reco-link">Ver tortas <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></span>
         </div>
-      </div>
+      </a>
+      <a href="menu.html#desayunos" class="reco-card reveal">
+        <div class="reco-media">
+          <img src="platillo-molletes.webp" srcset="platillo-molletes-640.webp 640w, platillo-molletes.webp 828w" sizes="(max-width: 768px) 100vw, 33vw" width="828" height="1015" alt="Desayuno servido con café" loading="lazy"/>
+          <span class="reco-badge">Desde las 7 am</span>
+        </div>
+        <div class="reco-body">
+          <h3 class="reco-title">Desayunos</h3>
+          <p class="reco-text">Huevos al gusto y chilaquiles rojos o verdes para empezar el día.</p>
+          <span class="reco-link">Ver desayunos <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></span>
+        </div>
+      </a>
+      <a href="menu.html#platillos" class="reco-card reveal">
+        <div class="reco-media">
+          <img src="platillo-platos.webp" srcset="platillo-platos-640.webp 640w, platillo-platos.webp 813w" sizes="(max-width: 768px) 100vw, 33vw" width="813" height="1101" alt="Milanesa con guarnición" loading="lazy"/>
+          <span class="reco-badge">Comida</span>
+        </div>
+        <div class="reco-body">
+          <h3 class="reco-title">Milanesas</h3>
+          <p class="reco-text">De res o de pollo, con su guarnición. También carne asada y fajitas.</p>
+          <span class="reco-link">Ver platillos <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></span>
+        </div>
+      </a>
     </div>
 
-    <!-- PLATILLOS -->
-    <div id="tab-platillos" class="menu-panel">
-      <div class="menu-list-grid">
-        <div class="menu-list-item">Milanesa de res</div>
-        <div class="menu-list-item">Milanesa de pollo</div>
-        <div class="menu-list-item">Carne asada</div>
-        <div class="menu-list-item">Pollo a la plancha</div>
-        <div class="menu-list-item">Bistec a la mexicana</div>
-        <div class="menu-list-item">Fajitas de pollo</div>
-        <div class="menu-list-item">Filete de pescado empanizado</div>
-        <div class="menu-list-item">Filete de pescado a la plancha</div>
-      </div>
-    </div>
-
-    <!-- OTROS -->
-    <div id="tab-otros" class="menu-panel">
-      <div class="menu-list-grid">
-        <div class="menu-list-item">Quesadillas</div>
-        <div class="menu-list-item">Burritos</div>
-        <div class="menu-list-item">Sincronizadas</div>
-        <div class="menu-list-item">Hamburguesas con papas</div>
-        <div class="menu-list-item">Chavindecas</div>
-        <div class="menu-list-item">Gringas</div>
-        <div class="menu-list-item">Ensaladas</div>
-        <div class="menu-list-item">Sándwich</div>
-      </div>
-    </div>
-
-    <!-- BEBIDAS -->
-    <div id="tab-bebidas" class="menu-panel">
-      <div class="menu-category">
-        <p class="menu-subcategory">Aguas frescas</p>
-        <div class="menu-list-grid">
-          <div class="menu-list-item">Piña</div>
-          <div class="menu-list-item">Papaya</div>
-          <div class="menu-list-item">Limón</div>
-          <div class="menu-list-item">Avena</div>
-          <div class="menu-list-item">Fresa</div>
-          <div class="menu-list-item">Jamaica</div>
-          <div class="menu-list-item">Naranja</div>
-        </div>
-      </div>
-      <div class="menu-category">
-        <p class="menu-subcategory">Refrescos</p>
-        <div class="menu-list-grid">
-          <div class="menu-list-item">Coca-Cola</div>
-          <div class="menu-list-item">Sprite</div>
-          <div class="menu-list-item">Fanta</div>
-          <div class="menu-list-item">Manzanita</div>
-          <div class="menu-list-item">Fresca</div>
-          <div class="menu-list-item">Agua mineral</div>
-          <div class="menu-list-item">Delaware</div>
-        </div>
-      </div>
-      <div class="menu-category">
-        <p class="menu-subcategory">Otros</p>
-        <div class="menu-list-grid">
-          <div class="menu-list-item">Licuado de plátano</div>
-          <div class="menu-list-item">Licuado de manzana</div>
-          <div class="menu-list-item">Licuado de papaya</div>
-          <div class="menu-list-item">Licuado de fresa</div>
-          <div class="menu-list-item">Jugo de naranja natural</div>
-          <div class="menu-list-item">Jugo de zanahoria</div>
-          <div class="menu-list-item">Jugo del Valle</div>
-          <div class="menu-list-item">Agua natural</div>
-        </div>
-      </div>
-    </div>
-
-    <div style="margin-top:2.5rem;padding:1.5rem;border:1px dashed rgba(232,160,32,0.3);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;background:var(--accent-dim);">
-      <p style="font-size:0.82rem;color:var(--muted);">¿Quieres ordenar o tienes alguna duda del menú?</p>
-      <a href="tel:+523285243317" style="display:inline-flex;align-items:center;gap:0.5rem;text-decoration:none;background:var(--accent);color:var(--bg);font-size:0.75rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:0.7rem 1.4rem;">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-        Llamar ahora
+    <div class="reco-more reveal">
+      <a href="menu.html" class="btn btn-ghost">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        Ver menú completo
       </a>
     </div>
   </section>
 
-  <!-- REFERENCIA DE PLATILLOS -->
-  <section id="referencia" class="section">
-    <div class="section-header">
-      <span class="section-num">02</span>
-      <h2 class="section-title">Referencia de platillos</h2>
-      <div class="section-line"></div>
-    </div>
-
-    <!-- Carrusel de fotos -->
-    <div class="carrusel" id="carrusel">
-      <div class="carrusel-track" id="carruselTrack">
-        <div class="carrusel-slide">
-          <img src="platillo-torta.webp" alt="Torta El Güero"/>
-          <div class="carrusel-overlay">
-            <p class="carrusel-label">Nuestras tortas</p>
-            <p class="carrusel-caption">Preparadas al momento</p>
-          </div>
-        </div>
-        <div class="carrusel-slide">
-          <img src="platillo-molletes.webp" alt="Molletes El Güero"/>
-          <div class="carrusel-overlay">
-            <p class="carrusel-label">Desayunos</p>
-            <p class="carrusel-caption">Molletes con café</p>
-          </div>
-        </div>
-        <div class="carrusel-slide">
-          <img src="platillo-platos.webp" alt="Platillos El Güero"/>
-          <div class="carrusel-overlay">
-            <p class="carrusel-label">Platillos</p>
-            <p class="carrusel-caption">Milanesas y carnes</p>
-          </div>
-        </div>
-        <div class="carrusel-slide">
-          <img src="foto-interior.webp" alt="Interior El Güero"/>
-          <div class="carrusel-overlay">
-            <p class="carrusel-label">Nuestro local</p>
-            <p class="carrusel-caption">Amplio y cómodo</p>
-          </div>
-        </div>
-        <div class="carrusel-slide">
-          <img src="foto-dia.webp" alt="Fachada El Güero"/>
-          <div class="carrusel-overlay">
-            <p class="carrusel-label">Visítanos</p>
-            <p class="carrusel-caption">Lonchería El Güero</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Controles -->
-      <button class="carrusel-btn carrusel-prev" onclick="moverCarrusel(-1)" aria-label="Anterior">
-        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
-          <circle cx="22" cy="22" r="21.5" stroke="#E8A020" stroke-opacity="0.5"/>
-          <circle cx="22" cy="22" r="21.5" fill="#E8A020" fill-opacity="0.08"/>
-          <polyline points="25,14 17,22 25,30" stroke="#E8A020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </button>
-      <button class="carrusel-btn carrusel-next" onclick="moverCarrusel(1)" aria-label="Siguiente">
-        <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
-          <circle cx="22" cy="22" r="21.5" stroke="#E8A020" stroke-opacity="0.5"/>
-          <circle cx="22" cy="22" r="21.5" fill="#E8A020" fill-opacity="0.08"/>
-          <polyline points="19,14 27,22 19,30" stroke="#E8A020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </button>
-
-      <!-- Puntos indicadores -->
-      <div class="carrusel-dots" id="carruselDots"></div>
-    </div>
-  </section>
-
-  <!-- GALERÍA -->
-  <section id="galeria">
-    <div class="galeria-grid">
-
-      <!-- Foto grande: fachada de día (ocupa 2 cols x 2 filas) -->
-      <div class="galeria-item large">
-        <img src="foto-dia.webp" alt="Fachada Lonchería El Güero"/>
-        <div class="galeria-overlay">
-          <p class="galeria-label">Nuestro local</p>
-          <p class="galeria-caption">Lonchería El Güero</p>
-        </div>
-      </div>
-
-      <!-- Interior -->
-      <div class="galeria-item">
-        <img src="foto-interior.webp" alt="Interior Lonchería El Güero"/>
-        <div class="galeria-overlay">
-          <p class="galeria-label">Ambiente</p>
-          <p class="galeria-caption">Amplio y cómodo</p>
-        </div>
-      </div>
-
-      <!-- Noche -->
-      <div class="galeria-item">
-        <img src="foto-noche.webp" alt="Lonchería El Güero de noche"/>
-        <div class="galeria-overlay">
-          <p class="galeria-label">Horario de Apertura</p>
-          <p class="galeria-caption">Desde las 7 am</p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- VALORACIONES -->
+  <!-- RESEÑAS -->
   <section id="valoraciones" class="section">
-    <div class="section-header">
+    <div class="section-header reveal">
       <span class="section-num">02</span>
       <h2 class="section-title">Reseñas</h2>
       <div class="section-line"></div>
     </div>
+    <p class="section-intro reveal">Lo que dicen quienes ya nos visitaron.</p>
 
-    <div class="rating-hero">
+    <div class="rating-hero reveal">
+      <div class="rating-big" data-count="4.7">4.7</div>
       <div>
-        <div class="rating-big">4.7</div>
-      </div>
-      <div>
-        <div class="rating-stars">
-          <span class="star">★</span><span class="star">★</span><span class="star">★</span>
-          <span class="star">★</span><span class="star half">★</span>
+        <div class="rating-stars" role="img" aria-label="4.7 de 5 estrellas">
+          <svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon half"><use href="#i-star"/></svg>
         </div>
         <div class="rating-count">Basado en reseñas de Google Maps</div>
       </div>
-      <div class="rating-source" style="margin-left:auto;">
+      <div class="rating-source">
         <div class="rating-source-name">Valoración en</div>
         <div class="rating-source-logo">Google Maps</div>
       </div>
     </div>
 
     <div class="reviews-grid">
-      <div class="review-card">
-        <div class="review-stars">
-          <span class="review-star">★</span><span class="review-star">★</span>
-          <span class="review-star">★</span><span class="review-star">★</span><span class="review-star">★</span>
-        </div>
-        <p class="review-text">"Excelente lugar para desayunar, almorzar y también comer. El güero te atiende muy bien y la comida es sabrosa, también facturan y le dan un plus."</p>
+      <article class="review-card reveal">
+        <svg class="review-quote" aria-hidden="true" fill="currentColor"><use href="#i-quote"/></svg>
+        <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+        <p class="review-text">Excelente lugar para desayunar, almorzar y también comer. El güero te atiende muy bien y la comida es sabrosa, también facturan y le dan un plus.</p>
         <div class="review-author">
-          <div class="review-avatar">KC</div>
+          <div class="review-avatar" aria-hidden="true">KC</div>
           <div>
             <div class="review-name">Kevin Eduardo Castañeda Espino</div>
             <div class="review-date">Google · Guía local · 155 reseñas</div>
           </div>
         </div>
-      </div>
-      <div class="review-card">
-        <div class="review-stars">
-          <span class="review-star">★</span><span class="review-star">★</span>
-          <span class="review-star">★</span><span class="review-star">★</span><span class="review-star">★</span>
-        </div>
-        <p class="review-text">"Muy buena comida, sobre todo los lonches cubanos."</p>
+      </article>
+      <article class="review-card reveal">
+        <svg class="review-quote" aria-hidden="true" fill="currentColor"><use href="#i-quote"/></svg>
+        <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+        <p class="review-text">Muy buena comida, sobre todo los lonches cubanos.</p>
         <div class="review-author">
-          <div class="review-avatar">GF</div>
+          <div class="review-avatar" aria-hidden="true">GF</div>
           <div>
             <div class="review-name">Gilberto Flores</div>
             <div class="review-date">Google · hace un día</div>
           </div>
         </div>
-      </div>
-      <div class="review-card">
-        <div class="review-stars">
-          <span class="review-star">★</span><span class="review-star">★</span>
-          <span class="review-star">★</span><span class="review-star">★</span><span class="review-star">★</span>
-        </div>
-        <p class="review-text">"Excelente lugar, muy buen servicio y muy buena la comida."</p>
+      </article>
+      <article class="review-card reveal">
+        <svg class="review-quote" aria-hidden="true" fill="currentColor"><use href="#i-quote"/></svg>
+        <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+        <p class="review-text">Excelente lugar, muy buen servicio y muy buena la comida.</p>
         <div class="review-author">
-          <div class="review-avatar">LS</div>
+          <div class="review-avatar" aria-hidden="true">LS</div>
           <div>
             <div class="review-name">Luis Salgado</div>
             <div class="review-date">Google · hace 3 meses</div>
           </div>
         </div>
-      </div>
-      <div class="review-card">
-        <div class="review-stars">
-          <span class="review-star">★</span><span class="review-star">★</span>
-          <span class="review-star">★</span><span class="review-star">★</span><span class="review-star">★</span>
-        </div>
-        <p class="review-text">"Ambiente de fonda a pie de carretera, de paso. Servicio regularmente rápido."</p>
+      </article>
+      <article class="review-card reveal">
+        <svg class="review-quote" aria-hidden="true" fill="currentColor"><use href="#i-quote"/></svg>
+        <div class="review-stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></div>
+        <p class="review-text">Ambiente de fonda a pie de carretera, de paso. Servicio regularmente rápido.</p>
         <div class="review-author">
-          <div class="review-avatar">LM</div>
+          <div class="review-avatar" aria-hidden="true">LM</div>
           <div>
             <div class="review-name">Luis Mariano Mata Ordaz</div>
             <div class="review-date">Google · Guía local · hace 3 meses</div>
           </div>
         </div>
-      </div>
+      </article>
     </div>
 
-    <p style="margin-top:1.5rem;font-size:0.72rem;color:var(--muted);text-align:center;letter-spacing:0.06em;">
-      Reseñas reales de Google Maps · <a href="https://www.google.com/maps?q=20.26623207113336,-102.47097398480702" target="_blank" style="color:var(--accent);text-decoration:none;">Ver todas las reseñas →</a>
+    <p class="reviews-more">
+      Reseñas reales de Google Maps · <a href="https://www.google.com/maps?q=20.26623207113336,-102.47097398480702" target="_blank" rel="noopener">Ver todas las reseñas →</a>
     </p>
   </section>
 
-  <!-- CÓMO LLEGAR -->
-  <section id="llegar" class="section">
-    <div class="section-header">
+  <!-- GALERÍA -->
+  <section id="galeria" class="section">
+    <div class="section-header reveal">
       <span class="section-num">03</span>
-      <h2 class="section-title">Cómo llegar</h2>
+      <h2 class="section-title">Galería</h2>
       <div class="section-line"></div>
     </div>
-
-    <div class="llegar-grid">
-      <div class="llegar-info">
-        <div class="info-block">
-          <div class="info-block-label">Dirección</div>
-          <div class="info-block-value">Carretera Tanhuato s/n · Vista Hermosa, Michoacan de Ocampo.</div>
-          <div class="info-block-sub">Vista Hermosa, Michoacán</div>
-        </div>
-        <div class="info-block">
-          <div class="info-block-label">Teléfono</div>
-          <div class="info-block-value">
-            <a href="tel:+523285243317" style="color:var(--accent);text-decoration:none;font-weight:600;">328 524 3317</a>
-          </div>
-          <div class="info-block-sub">Llama para hacer tu pedido</div>
-        </div>
-        <div class="info-block">
-          <div class="info-block-label">Celular</div>
-          <div class="info-block-value">
-            <a href="tel:+523511229510" style="color:var(--accent);text-decoration:none;font-weight:600;">351 122 9510</a>
-          </div>
-          <div class="info-block-sub">También disponible en este número</div>
-        </div>
-        <div class="info-block">
-          <div class="info-block-label">Horario</div>
-          <div class="info-block-value">Lun – Vie · 7:00 am – 5:00 pm</div>
-          <div class="info-block-sub">Sáb · 7:00 am – 4:00 pm</div>
-        </div>
-        <a href="https://www.google.com/maps?q=20.26623207113336,-102.47097398480702" target="_blank" class="btn-call" style="align-self:flex-start;margin-top:0.5rem;">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-          Abrir en Google Maps
-        </a>
-      </div>
-
-      <div class="map-embed">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30014.0!2d-102.47097398480702!3d20.26623207113336!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sLoncheria+El+Guero%2C+Vista+Hermosa%2C+Michoac%C3%A1n!5e0!3m2!1ses!2smx!4v1699000000000!5m2!1ses!2smx"
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          title="Ubicación Lonchería El Güero">
-        </iframe>
-        <a href="https://www.google.com/maps?q=20.26623207113336,-102.47097398480702" target="_blank" class="map-overlay-btn">
-          Ver mapa completo →
-        </a>
+    <div class="galeria-head reveal">
+      <p class="section-intro">Conoce nuestro local y algunos de nuestros platillos.</p>
+      <div class="galeria-nav">
+        <button class="galeria-arrow" id="galeriaPrev" aria-label="Fotos anteriores" disabled><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <button class="galeria-arrow" id="galeriaNext" aria-label="Más fotos"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
       </div>
     </div>
+
+    <div class="galeria-track reveal" id="galeriaTrack" role="region" aria-label="Galería de fotos" tabindex="0">
+      <figure class="galeria-item">
+        <button class="galeria-open" aria-label="Ampliar foto: Lonchería El Güero"></button>
+        <div class="galeria-media">
+          <img src="foto-dia.webp" srcset="foto-dia-640.webp 640w, foto-dia.webp 1280w" sizes="(max-width: 768px) 80vw, 30vw" width="1280" height="1056" alt="Fachada de Lonchería El Güero" style="object-position: 8% 50%" loading="lazy" decoding="async"/>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Nuestro local</p>
+          <p class="galeria-caption">Lonchería El Güero</p>
+        </figcaption>
+      </figure>
+      <figure class="galeria-item">
+        <button class="galeria-open" aria-label="Ampliar foto: Milanesas y carnes"></button>
+        <div class="galeria-media">
+          <img src="platillo-platos.webp" srcset="platillo-platos-640.webp 640w, platillo-platos.webp 813w" sizes="(max-width: 768px) 80vw, 30vw" width="813" height="1101" alt="Platillos de milanesa con guarnición" loading="lazy" decoding="async"/>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Platillos</p>
+          <p class="galeria-caption">Milanesas y carnes</p>
+        </figcaption>
+      </figure>
+      <figure class="galeria-item is-video">
+        <button class="galeria-open" aria-label="Ver video: Chilaquiles rojos y verdes"></button>
+        <div class="galeria-media">
+          <video src="video-chilaquiles.mp4" poster="video-chilaquiles-poster.webp" width="576" height="1024" muted loop playsinline preload="none" aria-label="Video de chilaquiles rojos y verdes"></video>
+          <span class="galeria-badge" aria-hidden="true">Video</span>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Desayunos</p>
+          <p class="galeria-caption">Chilaquiles rojos y verdes</p>
+        </figcaption>
+      </figure>
+      <figure class="galeria-item">
+        <button class="galeria-open" aria-label="Ampliar foto: Preparadas al momento"></button>
+        <div class="galeria-media">
+          <img src="platillo-torta.webp" srcset="platillo-torta-640.webp 640w, platillo-torta.webp 960w" sizes="(max-width: 768px) 80vw, 30vw" width="960" height="1280" alt="Torta preparada al momento" loading="lazy" decoding="async"/>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Nuestras tortas</p>
+          <p class="galeria-caption">Preparadas al momento</p>
+        </figcaption>
+      </figure>
+      <figure class="galeria-item">
+        <button class="galeria-open" aria-label="Ampliar foto: Con papas a la francesa"></button>
+        <div class="galeria-media">
+          <img src="platillo-hamburguesa.webp" srcset="platillo-hamburguesa-640.webp 640w, platillo-hamburguesa.webp 1280w" sizes="(max-width: 768px) 80vw, 30vw" width="1280" height="960" alt="Hamburguesa con papas a la francesa" loading="lazy" decoding="async"/>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Hamburguesas</p>
+          <p class="galeria-caption">Con papas a la francesa</p>
+        </figcaption>
+      </figure>
+      <figure class="galeria-item">
+        <button class="galeria-open" aria-label="Ampliar foto: Bistec a la mexicana"></button>
+        <div class="galeria-media">
+          <img src="platillo-bistec.webp" srcset="platillo-bistec-640.webp 640w, platillo-bistec.webp 960w" sizes="(max-width: 768px) 80vw, 30vw" width="960" height="1280" alt="Bistec a la mexicana con frijoles, queso fresco y aguacate" loading="lazy" decoding="async"/>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Platillos</p>
+          <p class="galeria-caption">Bistec a la mexicana</p>
+        </figcaption>
+      </figure>
+      <figure class="galeria-item">
+        <button class="galeria-open" aria-label="Ampliar foto: Amplio y cómodo"></button>
+        <div class="galeria-media">
+          <img src="foto-interior.webp" srcset="foto-interior-640.webp 640w, foto-interior.webp 1280w" sizes="(max-width: 768px) 80vw, 30vw" width="1280" height="960" alt="Interior de Lonchería El Güero" loading="lazy" decoding="async"/>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Ambiente</p>
+          <p class="galeria-caption">Amplio y cómodo</p>
+        </figcaption>
+      </figure>
+      <figure class="galeria-item">
+        <button class="galeria-open" aria-label="Ampliar foto: Para empezar el día"></button>
+        <div class="galeria-media">
+          <img src="platillo-molletes.webp" srcset="platillo-molletes-640.webp 640w, platillo-molletes.webp 828w" sizes="(max-width: 768px) 80vw, 30vw" width="828" height="1015" alt="Desayuno servido con café de olla" loading="lazy" decoding="async"/>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Desayunos</p>
+          <p class="galeria-caption">Para empezar el día</p>
+        </figcaption>
+      </figure>
+      <figure class="galeria-item">
+        <button class="galeria-open" aria-label="Ampliar foto: Quesadillas"></button>
+        <div class="galeria-media">
+          <img src="platillo-quesadillas.webp" srcset="platillo-quesadillas-640.webp 640w, platillo-quesadillas.webp 960w" sizes="(max-width: 768px) 80vw, 30vw" width="960" height="1280" alt="Quesadillas con limón" loading="lazy" decoding="async"/>
+        </div>
+        <figcaption class="galeria-info">
+          <p class="galeria-label">Antojitos</p>
+          <p class="galeria-caption">Quesadillas</p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="galeria-dots" id="galeriaDots" aria-label="Posición en la galería"></div>
+
+    <p class="reviews-more reveal">¿Se te antojó algo? <a href="menu.html">Ver el menú completo →</a></p>
   </section>
 
   <!-- SERVICIOS -->
-  <section id="servicios" class="section" style="background:var(--surface);">
-    <div class="section-header">
+  <section id="servicios" class="section">
+    <div class="section-header reveal">
       <span class="section-num">04</span>
       <h2 class="section-title">Servicios</h2>
       <div class="section-line"></div>
     </div>
+    <p class="section-intro reveal">Formas de pago, facturación y envíos a domicilio.</p>
 
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);">
-
-      <!-- MÉTODOS DE PAGO -->
-      <div style="background:var(--surface);padding:2.5rem 2rem;">
-        <p style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:1.25rem;">Métodos de pago</p>
-        <div style="display:flex;flex-direction:column;gap:1rem;">
-
-          <div style="display:flex;align-items:center;gap:1rem;padding:1rem;border:1px solid var(--border);background:var(--bg);">
-            <div style="width:40px;height:40px;background:var(--accent-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg>
-            </div>
-            <div>
-              <p style="font-size:0.88rem;font-weight:600;color:var(--text);">Efectivo</p>
-              <p style="font-size:0.75rem;color:var(--muted);">Pago directo en el establecimiento</p>
-            </div>
-          </div>
-
-          <div style="display:flex;align-items:center;gap:1rem;padding:1rem;border:1px solid var(--border);background:var(--bg);">
-            <div style="width:40px;height:40px;background:var(--accent-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M20 4H4c-1.11 0-2 .89-2 2v12c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg>
-            </div>
-            <div>
-              <p style="font-size:0.88rem;font-weight:600;color:var(--text);">Tarjeta</p>
-              <p style="font-size:0.75rem;color:var(--muted);">Crédito y débito aceptados</p>
-            </div>
-          </div>
-
-          <div style="display:flex;align-items:center;gap:1rem;padding:1rem;border:1px solid var(--border);background:var(--bg);">
-            <div style="width:40px;height:40px;background:var(--accent-dim);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
-            </div>
-            <div>
-              <p style="font-size:0.88rem;font-weight:600;color:var(--text);">Transferencia</p>
-              <p style="font-size:0.75rem;color:var(--muted);">SPEI / transferencia bancaria</p>
-            </div>
-          </div>
-
-          <div style="display:flex;align-items:center;gap:1rem;padding:1rem;border:1px dashed rgba(232,160,32,0.3);background:var(--accent-dim);">
-            <div style="width:40px;height:40px;background:rgba(232,160,32,0.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zm-2 8l-3-3 1.41-1.41L10 14.17l4.59-4.58L16 11l-6 6z"/></svg>
-            </div>
-            <div>
-              <p style="font-size:0.88rem;font-weight:600;color:var(--accent);">Facturación disponible</p>
-              <p style="font-size:0.75rem;color:var(--muted);">Solicítala al momento de tu compra</p>
-            </div>
-          </div>
-
-        </div>
+    <div class="servicios-grid">
+      <div class="reveal">
+        <p class="servicios-label">Métodos de pago</p>
+        <ul class="pago-list">
+          <li class="pago-item">
+            <div class="pago-icon" data-anim="cash"><svg class="icon" aria-hidden="true"><use href="#i-cash"/></svg></div>
+            <div><p class="pago-title">Efectivo</p><p class="pago-desc">Pago directo en el establecimiento</p></div>
+          </li>
+          <li class="pago-item">
+            <div class="pago-icon" data-anim="card"><svg class="icon" aria-hidden="true"><use href="#i-card"/></svg></div>
+            <div><p class="pago-title">Tarjeta</p><p class="pago-desc">Crédito y débito aceptados</p></div>
+          </li>
+          <li class="pago-item">
+            <div class="pago-icon" data-anim="mobile"><svg class="icon" aria-hidden="true"><use href="#i-mobile"/></svg></div>
+            <div><p class="pago-title">Transferencia</p><p class="pago-desc">SPEI / transferencia bancaria</p></div>
+          </li>
+          <li class="pago-item destacado">
+            <div class="pago-icon" data-anim="invoice"><svg class="icon" aria-hidden="true"><use href="#i-invoice"/></svg></div>
+            <div><p class="pago-title">Facturación disponible</p><p class="pago-desc">Solicítala al momento de tu compra</p></div>
+          </li>
+        </ul>
       </div>
 
-      <!-- SERVICIO A DOMICILIO -->
-      <div style="background:var(--surface);padding:2.5rem 2rem;display:flex;flex-direction:column;justify-content:center;">
-        <p style="font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:1.25rem;">Servicio a domicilio</p>
-        <div style="border:1px solid var(--border);background:var(--bg);padding:2rem;">
-          <div style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:var(--accent);line-height:1;margin-bottom:1rem;">🛵</div>
-          <p style="font-size:1.1rem;font-weight:600;color:var(--text);margin-bottom:0.5rem;">Llevamos tu pedido hasta tu puerta</p>
-          <p style="font-size:0.82rem;color:var(--muted);line-height:1.8;margin-bottom:1.5rem;">Realizamos envíos a domicilio dentro de la zona. Llama para conocer cobertura y tiempos de entrega.</p>
-          <a href="tel:+523285243317" style="display:inline-flex;align-items:center;gap:0.6rem;text-decoration:none;background:var(--accent);color:var(--bg);font-size:0.75rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.8rem 1.5rem;">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      <div class="reveal">
+        <p class="servicios-label">Servicio a domicilio</p>
+        <div class="domicilio-card">
+          <div class="domicilio-icon"><span class="domicilio-lines" aria-hidden="true"></span><svg class="icon" aria-hidden="true"><use href="#i-scooter"/></svg></div>
+          <h3 class="domicilio-title">Llevamos tu pedido hasta tu puerta</h3>
+          <p class="domicilio-desc">Realizamos envíos a domicilio dentro de la zona. Llama para conocer cobertura y tiempos de entrega.</p>
+          <a href="tel:+523285243317" class="btn btn-primary">
+            <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
             Pedir a domicilio
           </a>
         </div>
       </div>
-
     </div>
   </section>
 
+  <!-- CÓMO LLEGAR -->
+  <section id="llegar" class="section">
+    <div class="section-header reveal">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Cómo llegar</h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="ubicacion reveal">
+      <div class="ubicacion-map">
+        <iframe src="https://www.google.com/maps?q=20.26623207113336,-102.47097398480702&amp;z=16&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Mapa con la ubicación de Lonchería El Güero"></iframe>
+      </div>
+      <span class="ubicacion-corner tr" aria-hidden="true"></span>
+
+      <div class="ubicacion-card">
+        <p class="eyebrow">Te esperamos</p>
+        <h3 class="ubicacion-title">Carretera Tanhuato s/n</h3>
+        <p class="ubicacion-sub">Vista Hermosa, Michoacán de Ocampo</p>
+        <p class="status-badge" data-status role="status"></p>
+
+        <ul class="ubicacion-datos">
+          <li class="ubicacion-dato">
+            <span class="ubicacion-dato-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+            <div><p class="ubicacion-dato-label">Horario</p><p class="ubicacion-dato-value">Lun – Vie · 7:00 am – 5:00 pm<br><span>Sáb · 7:00 am – 4:00 pm · Dom cerrado</span></p></div>
+          </li>
+          <li class="ubicacion-dato">
+            <span class="ubicacion-dato-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <div><p class="ubicacion-dato-label">Teléfono</p><p class="ubicacion-dato-value"><a href="tel:+523285243317">328 524 3317</a> <span>· pedidos</span></p></div>
+          </li>
+          <li class="ubicacion-dato">
+            <span class="ubicacion-dato-icon"><svg class="icon" aria-hidden="true"><use href="#i-mobile"/></svg></span>
+            <div><p class="ubicacion-dato-label">Celular</p><p class="ubicacion-dato-value"><a href="tel:+523511229510">351 122 9510</a></p></div>
+          </li>
+        </ul>
+
+        <div class="ubicacion-actions">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=20.26623207113336,-102.47097398480702" target="_blank" rel="noopener" class="btn btn-primary">
+            <svg class="icon" aria-hidden="true"><use href="#i-nav"/></svg>
+            Cómo llegar
+          </a>
+          <a href="https://waze.com/ul?ll=20.26623207113336,-102.47097398480702&amp;navigate=yes" target="_blank" rel="noopener" class="btn btn-ghost">Abrir en Waze</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- VISOR DE FOTOS -->
+  <dialog class="lightbox" id="lightbox" aria-label="Visor de fotos y video">
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" id="lightboxImg" alt=""/>
+      <video class="lightbox-img" id="lightboxVideo" controls loop playsinline preload="none" hidden></video>
+      <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Cerrar visor"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button class="lightbox-btn lightbox-prev" id="lightboxPrev" aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+    <button class="lightbox-btn lightbox-next" id="lightboxNext" aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+    <p class="lightbox-count" id="lightboxCount" aria-live="polite"></p>
+  </dialog>
+
   <!-- FOOTER -->
   <footer>
-    <div class="footer-logo">Lonchería El Güero</div>
-    <div class="social-links">
-      <a href="https://www.tiktok.com/@_loncheriaelguero" target="_blank" class="social-link" aria-label="TikTok">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.16 8.16 0 0 0 4.77 1.52V6.75a4.85 4.85 0 0 1-1-.06z"/></svg>
-      </a>
-      <a href="https://www.facebook.com/RESTAURANTDECOMIDA" target="_blank" class="social-link" aria-label="Facebook">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-      </a>
-      <a href="https://www.instagram.com/loncheriaelguero" target="_blank" class="social-link" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
-      </a>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="brand/logo-texto.png" width="311" height="147" alt="Lonchería El Güero" loading="lazy"/>
+        <p class="footer-copy">Carretera Tanhuato s/n · Vista Hermosa, Mich.<br>Lun – Vie 7:00 am – 5:00 pm · Sáb 7:00 am – 4:00 pm</p>
+        <p class="footer-copy"><a href="tel:+523285243317">328 524 3317</a> · <a href="tel:+523511229510">351 122 9510</a></p>
+      </div>
+      <div class="footer-social">
+        <p class="footer-social-title">Síguenos en redes</p>
+        <div class="social-row">
+          <a href="https://www.facebook.com/RESTAURANTDECOMIDA" target="_blank" rel="noopener" class="social-btn facebook" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-facebook"/></svg><span>Facebook</span></a>
+          <a href="https://www.instagram.com/loncheriaelguero" target="_blank" rel="noopener" class="social-btn instagram" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram</span></a>
+          <a href="https://www.tiktok.com/@_loncheriaelguero" target="_blank" rel="noopener" class="social-btn tiktok" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span>TikTok</span></a>
+        </div>
+      </div>
     </div>
-    <p class="footer-copy">Carretera Tanhuato s/n · Vista Hermosa, Mich. · <a href="tel:+523285243317" style="color:var(--accent);text-decoration:none;">328 524 3317</a> · <a href="tel:+523511229510" style="color:var(--accent);text-decoration:none;">351 122 9510</a></p>
+    <div class="footer-legal">
+      <p>© <span id="year">2026</span> Lonchería El Güero · Todos los derechos reservados</p>
+      <p class="footer-credit">Sitio creado por TLV-Digital</p>
+    </div>
   </footer>
 
-  <script>
-    // ── INDICADOR ABIERTO/CERRADO ──
-    (function() {
-      const badge = document.getElementById('statusBadge');
-      if (!badge) return;
-
-      // Horario: Lun-Sáb 7:00am - 5:00pm (hora México Centro UTC-6)
-      const ahora = new Date();
-      const offset = -6;
-      const utc = ahora.getTime() + ahora.getTimezoneOffset() * 60000;
-      const mx = new Date(utc + 3600000 * offset);
-      const dia = mx.getDay(); // 0=Dom, 1=Lun ... 6=Sáb
-      const hora = mx.getHours();
-      const minutos = mx.getMinutes();
-      const tiempoActual = hora * 60 + minutos;
-      const apertura = 7 * 60;  // 7:00am
-      const esSabado = dia === 6;
-      const cierreSemana = 17 * 60;  // 5:00pm Lun-Vie
-      const cierreSabado = 16 * 60;  // 4:00pm Sáb
-      const cierre = esSabado ? cierreSabado : cierreSemana;
-      const horaCierre = esSabado ? '4:00 pm' : '5:00 pm';
-
-      const esHorarioLaboral = dia >= 1 && dia <= 6;
-      const esDentroDeHorario = tiempoActual >= apertura && tiempoActual < cierre;
-      const estaAbierto = esHorarioLaboral && esDentroDeHorario;
-
-      if (estaAbierto) {
-        badge.className = 'status-badge abierto';
-        badge.innerHTML = `<span class="status-dot"></span> Abierto · Cierra a las ${horaCierre}`;
-      } else {
-        let proximaApertura = '';
-        if (dia === 0) proximaApertura = '· Abre el lunes 7:00 am';
-        else if (tiempoActual >= cierre) proximaApertura = dia === 6 ? '· Abre el lunes 7:00 am' : '· Abre mañana 7:00 am';
-        else proximaApertura = '· Abre hoy 7:00 am';
-        badge.className = 'status-badge cerrado';
-        badge.innerHTML = `<span class="status-dot"></span> Cerrado ${proximaApertura}`;
-      }
-    })();
-    function showTab(name) {
-      document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
-      document.getElementById('tab-' + name).classList.add('active');
-      event.target.classList.add('active');
-    }
-
-    // ── MENÚ HAMBURGUESA ──
-    function toggleMenu() {
-      const menu = document.getElementById('mobileMenu');
-      const hamburger = document.getElementById('hamburger');
-      menu.classList.toggle('open');
-      hamburger.classList.toggle('open');
-    }
-
-    function closeMenu() {
-      document.getElementById('mobileMenu').classList.remove('open');
-      document.getElementById('hamburger').classList.remove('open');
-    }
-
-    // ── CARRUSEL ──
-    let currentSlide = 0;
-    const slides = document.querySelectorAll('.carrusel-slide');
-    const track = document.getElementById('carruselTrack');
-    const dotsContainer = document.getElementById('carruselDots');
-    let autoplayTimer;
-
-    // Crear puntos
-    slides.forEach((_, i) => {
-      const dot = document.createElement('button');
-      dot.classList.add('carrusel-dot');
-      if (i === 0) dot.classList.add('active');
-      dot.addEventListener('click', () => irASlide(i));
-      dotsContainer.appendChild(dot);
-    });
-
-    function actualizarCarrusel() {
-      track.style.transform = `translateX(-${currentSlide * 100}%)`;
-      slides.forEach((s, i) => s.classList.toggle('active', i === currentSlide));
-      document.querySelectorAll('.carrusel-dot').forEach((d, i) => d.classList.toggle('active', i === currentSlide));
-    }
-
-    function moverCarrusel(dir) {
-      currentSlide = (currentSlide + dir + slides.length) % slides.length;
-      actualizarCarrusel();
-      reiniciarAutoplay();
-    }
-
-    function irASlide(n) {
-      currentSlide = n;
-      actualizarCarrusel();
-      reiniciarAutoplay();
-    }
-
-    function reiniciarAutoplay() {
-      clearInterval(autoplayTimer);
-      autoplayTimer = setInterval(() => moverCarrusel(1), 3500);
-    }
-
-    // Iniciar
-    slides[0].classList.add('active');
-    reiniciarAutoplay();
-
-    // Swipe en móvil
-    let touchStartX = 0;
-    document.getElementById('carrusel').addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; });
-    document.getElementById('carrusel').addEventListener('touchend', e => {
-      const diff = touchStartX - e.changedTouches[0].clientX;
-      if (Math.abs(diff) > 50) moverCarrusel(diff > 0 ? 1 : -1);
-    });
-  </script>
+  <script src="app.js" defer></script>
 </body>
 </html>
